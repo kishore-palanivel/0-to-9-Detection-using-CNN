@@ -1,0 +1,46 @@
+{
+  "selected": "base",
+  "candidates": [
+    {
+      "name": "base",
+      "model": "best_before_bn.pt",
+      "validation": {
+        "confidence": 0.5,
+        "margin": 0.15,
+        "distance": 16.0,
+        "false_positive_rate": 0.004158004158004158,
+        "false_positive_upper95": 0.009042115096872612,
+        "correct_accept_rate": 0.9912987431517886,
+        "wrong_accept_rate": 0.003222687721559781
+      },
+      "validation_loss": 0.025759195080744528,
+      "score": [
+        true,
+        0.984853367708669,
+        -0.003222687721559781,
+        -0.025759195080744528
+      ]
+    },
+    {
+      "name": "bn",
+      "model": "bn_candidate.pt",
+      "validation": {
+        "confidence": 0.0,
+        "margin": 0.3,
+        "distance": 16.0,
+        "false_positive_rate": 0.004851004851004851,
+        "false_positive_upper95": 0.009979649532862145,
+        "correct_accept_rate": 0.9906542056074766,
+        "wrong_accept_rate": 0.003544956493715759
+      },
+      "validation_loss": 0.02419539681134694,
+      "score": [
+        true,
+        0.9835642926200451,
+        -0.003544956493715759,
+        -0.02419539681134694
+      ]
+    }
+  ],
+  "criterion": "Validation Wilson FPR upper95 <=1%, then correct acceptance - 2*wrong acceptance; no test data used"
+}

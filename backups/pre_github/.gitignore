@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+dataset0to9/
+data/*.npz
+backups/
+*.log
+.streamlit/secrets.toml
+results/.matplotlib/
+data/**/*.npz
+data/v2/generated/

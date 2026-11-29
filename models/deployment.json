@@ -1,0 +1,8 @@
+{
+  "generation": 2,
+  "source_name": "final",
+  "model_sha256": "ad0eaaaac166eec3b7d53f752242ee26fc85d09aa4730d36733b885e0f25bcf4",
+  "calibration_sha256": "f6f824535f42599aa5bee34ad7f7b3eda8d3b6939a61d78b096773126547ae64",
+  "data_dir": "data/v2_final",
+  "test_manifest_sha256": "393936c073e48c0d9bb12d70432a307c97dd215302df46368d57719ca32fda3c"
+}

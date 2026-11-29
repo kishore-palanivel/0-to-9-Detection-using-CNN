@@ -1,0 +1,12 @@
+{
+  "method": "Visual review of class contact sheets and original images; not exhaustive relabeling",
+  "confirmed_label_errors": [],
+  "review_candidates": [
+    {
+      "path": "dataset0to9/5/Five_full (1301).jpg",
+      "assigned_label": 5,
+      "reason": "Unusual handwritten 5 resembles 3; requires source-author review. Label preserved.",
+      "split": "train"
+    }
+  ]
+}

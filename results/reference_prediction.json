@@ -1,0 +1,15 @@
+{
+  "scope": "Single supplied 3D printed digit; diagnostic only, outside handwriting support",
+  "prediction": {
+    "digit": null,
+    "confidence": 0.15924999117851257,
+    "status": "Unknown",
+    "reason": "rejection_gate",
+    "bbox": [
+      255,
+      142,
+      775,
+      992
+    ]
+  }
+}

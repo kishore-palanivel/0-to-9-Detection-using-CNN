@@ -1,0 +1,17 @@
+.venv/
+.publish-state/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.log
+.streamlit/secrets.toml
+.matplotlib/
+results/streamlit.pid
+.env
+.env.*
+!.env.example
+.aws/
+.codex/
+.agents/
+*.key
+*.pem

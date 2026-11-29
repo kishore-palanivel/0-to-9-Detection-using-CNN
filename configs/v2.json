@@ -1,0 +1,15 @@
+{
+  "seed": 20261129,
+  "image_size": 40,
+  "threads": 6,
+  "batch_size": 128,
+  "epochs": 22,
+  "patience": 7,
+  "learning_rate": 0.001,
+  "data_dir": "data/v2",
+  "preprocessing": "canonical-v2",
+  "mnist_train_per_class": 1500,
+  "mnist_validation_per_class": 200,
+  "printed_per_font_class": 50,
+  "negative_candidates": 12000
+}

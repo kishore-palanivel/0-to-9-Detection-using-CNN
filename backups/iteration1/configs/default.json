@@ -1,0 +1,12 @@
+{
+  "seed": 20261128,
+  "image_size": 32,
+  "threads": 6,
+  "batch_size": 128,
+  "epochs": 24,
+  "patience": 6,
+  "learning_rate": 0.001,
+  "negative_train": 7000,
+  "negative_validation": 2000,
+  "negative_test": 3000
+}

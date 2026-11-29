@@ -1,0 +1,3 @@
+# Checkpoints bind calibration and dataset manifests to exact file hashes.
+# Preserve original bytes on every platform, including JSON and NPZ files.
+* -text

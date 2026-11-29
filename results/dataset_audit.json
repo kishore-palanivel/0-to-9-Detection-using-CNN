@@ -1,0 +1,127 @@
+{
+  "total_files": 21555,
+  "readable": 21555,
+  "class_counts": {
+    "0": 2236,
+    "1": 2241,
+    "2": 2233,
+    "3": 2202,
+    "4": 2179,
+    "5": 2126,
+    "6": 2121,
+    "7": 2116,
+    "8": 2085,
+    "9": 2016
+  },
+  "image_sizes": {
+    "(90, 140)": 21555
+  },
+  "modes": {
+    "RGB": 21555
+  },
+  "corrupt": [],
+  "invalid_preprocessing": 812,
+  "exact_canonical_duplicate_count": 55,
+  "perceptual_groups": 20643,
+  "cross_label_conflicting_groups": [],
+  "conflict_images": 0,
+  "split_counts": {
+    "train": {
+      "0": 1509,
+      "1": 1552,
+      "2": 1516,
+      "3": 1478,
+      "4": 1430,
+      "5": 1261,
+      "6": 1456,
+      "7": 1472,
+      "8": 1445,
+      "9": 1353
+    },
+    "validation": {
+      "0": 324,
+      "1": 333,
+      "2": 326,
+      "3": 316,
+      "4": 306,
+      "5": 270,
+      "6": 314,
+      "7": 315,
+      "8": 309,
+      "9": 290
+    },
+    "test": {
+      "0": 324,
+      "1": 332,
+      "2": 327,
+      "3": 318,
+      "4": 308,
+      "5": 271,
+      "6": 313,
+      "7": 315,
+      "8": 312,
+      "9": 293
+    }
+  },
+  "split_groups": {
+    "train": 14445,
+    "validation": 3097,
+    "test": 3101
+  },
+  "label_audit": "Cross-label duplicate conflicts quarantined; remaining labels not exhaustively human verified.",
+  "provenance": "No author/writer IDs, source or license supplied; writer independence cannot be certified.",
+  "negative_samples": {
+    "train": {
+      "count": 5510,
+      "categories": {
+        "alphabet": 902,
+        "cross": 1450,
+        "dots": 43,
+        "noise": 676,
+        "rectangle": 874,
+        "texture": 782,
+        "triangle": 783
+      },
+      "cross_split_canonical_overlap": 0,
+      "groups": 3223
+    },
+    "validation": {
+      "count": 1443,
+      "categories": {
+        "alphabet": 298,
+        "cross": 4,
+        "dots": 15,
+        "noise": 225,
+        "rectangle": 300,
+        "texture": 261,
+        "triangle": 340
+      },
+      "cross_split_canonical_overlap": 0,
+      "groups": 1075
+    },
+    "test": {
+      "count": 1510,
+      "categories": {
+        "alphabet": 300,
+        "blank": 1,
+        "cross": 5,
+        "dots": 15,
+        "noise": 226,
+        "rectangle": 325,
+        "texture": 261,
+        "triangle": 377
+      },
+      "cross_split_canonical_overlap": 0,
+      "groups": 1079
+    },
+    "omitted_digit_perceptual_matches": 0
+  },
+  "fonts": [
+    "C:\\Windows\\Fonts\\arial.ttf",
+    "C:\\Windows\\Fonts\\times.ttf",
+    "C:\\Windows\\Fonts\\cour.ttf",
+    "C:\\Windows\\Fonts\\calibri.ttf",
+    "C:\\Windows\\Fonts\\verdana.ttf",
+    "C:\\Windows\\Fonts\\tahoma.ttf"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "validation_false_positive_target": 0.0065,
+  "negative_category_cap": 0.05,
+  "minimum_category_samples": 50,
+  "wrong_digit_penalty": 1,
+  "required_validation_examples": [],
+  "domain_weights": {"local": 0.4, "mnist": 0.2, "printed": 0.1, "stress": 0.3},
+  "note": "Empirical validation operating point with a margin below the 1% engineering target. Wilson intervals are reported, not treated as a distribution-free guarantee."
+}

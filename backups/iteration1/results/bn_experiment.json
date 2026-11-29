@@ -1,0 +1,17 @@
+{
+  "experiment": "Unaugmented training-only batch-normalization statistic refresh",
+  "before": {
+    "validation_loss": 0.025759195080744528,
+    "validation_accuracy": 0.9934007919049714
+  },
+  "after": {
+    "validation_loss": 0.02419539681134694,
+    "validation_accuracy": 0.9927408710954685
+  },
+  "selected": false,
+  "selection_criterion": "Lower validation multiclass loss",
+  "training_images_used": 19968,
+  "test_data_loaded": false,
+  "selected_by_validation_loss": true,
+  "final_selection_criterion": "Calibrated validation rejection behavior"
+}

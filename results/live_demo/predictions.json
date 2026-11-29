@@ -1,0 +1,384 @@
+{
+  "model_sha256": "ad0eaaaac166eec3b7d53f752242ee26fc85d09aa4730d36733b885e0f25bcf4",
+  "selection": "Original demo sample per digit (now validation); four controlled negatives; supplied printed reference; the same original failures for digits 0, 4, 9. Training-feedback cases are marked. No replacement based on new results.",
+  "digit_correct": 10,
+  "digit_total": 10,
+  "controlled_negatives_rejected": 4,
+  "controlled_negative_total": 4,
+  "examples": [
+    {
+      "name": "Digit 0",
+      "image": "dataset0to9/0/Zero_full (1507).jpg",
+      "category": "first_test_example",
+      "expected": 0,
+      "result": {
+        "digit": 0,
+        "confidence": 0.9994412064552307,
+        "status": "0",
+        "reason": "accepted",
+        "bbox": [
+          19,
+          53,
+          36,
+          46
+        ]
+      },
+      "correct": true,
+      "used_for_training": false,
+      "elapsed_ms": 14.873200001602527
+    },
+    {
+      "name": "Digit 1",
+      "image": "dataset0to9/1/One_full (830).jpg",
+      "category": "first_test_example",
+      "expected": 1,
+      "result": {
+        "digit": 1,
+        "confidence": 0.9995729327201843,
+        "status": "1",
+        "reason": "accepted",
+        "bbox": [
+          19,
+          29,
+          45,
+          68
+        ]
+      },
+      "correct": true,
+      "used_for_training": false,
+      "elapsed_ms": 4.685399995651096
+    },
+    {
+      "name": "Digit 2",
+      "image": "dataset0to9/2/Two_full (470).jpg",
+      "category": "first_test_example",
+      "expected": 2,
+      "result": {
+        "digit": 2,
+        "confidence": 0.9997444748878479,
+        "status": "2",
+        "reason": "accepted",
+        "bbox": [
+          9,
+          8,
+          66,
+          124
+        ]
+      },
+      "correct": true,
+      "used_for_training": false,
+      "elapsed_ms": 4.549100005533546
+    },
+    {
+      "name": "Digit 3",
+      "image": "dataset0to9/3/Three_full (1775).jpg",
+      "category": "first_test_example",
+      "expected": 3,
+      "result": {
+        "digit": 3,
+        "confidence": 0.9999023675918579,
+        "status": "3",
+        "reason": "accepted",
+        "bbox": [
+          21,
+          34,
+          42,
+          73
+        ]
+      },
+      "correct": true,
+      "used_for_training": false,
+      "elapsed_ms": 4.236400003719609
+    },
+    {
+      "name": "Digit 4",
+      "image": "dataset0to9/4/Four_full (1090).jpg",
+      "category": "first_test_example",
+      "expected": 4,
+      "result": {
+        "digit": 4,
+        "confidence": 0.9974164962768555,
+        "status": "4",
+        "reason": "accepted",
+        "bbox": [
+          16,
+          50,
+          48,
+          59
+        ]
+      },
+      "correct": true,
+      "used_for_training": false,
+      "elapsed_ms": 5.489399998623412
+    },
+    {
+      "name": "Digit 5",
+      "image": "dataset0to9/5/Five_full (1751).jpg",
+      "category": "first_test_example",
+      "expected": 5,
+      "result": {
+        "digit": 5,
+        "confidence": 0.999951958656311,
+        "status": "5",
+        "reason": "accepted",
+        "bbox": [
+          17,
+          29,
+          73,
+          56
+        ]
+      },
+      "correct": true,
+      "used_for_training": false,
+      "elapsed_ms": 5.921299998590257
+    },
+    {
+      "name": "Digit 6",
+      "image": "dataset0to9/6/Six_full (102).jpg",
+      "category": "first_test_example",
+      "expected": 6,
+      "result": {
+        "digit": 6,
+        "confidence": 0.9996722936630249,
+        "status": "6",
+        "reason": "accepted",
+        "bbox": [
+          17,
+          41,
+          48,
+          50
+        ]
+      },
+      "correct": true,
+      "used_for_training": false,
+      "elapsed_ms": 5.64200000371784
+    },
+    {
+      "name": "Digit 7",
+      "image": "dataset0to9/7/Seven_full (725).jpg",
+      "category": "first_test_example",
+      "expected": 7,
+      "result": {
+        "digit": 7,
+        "confidence": 0.9999414682388306,
+        "status": "7",
+        "reason": "accepted",
+        "bbox": [
+          23,
+          28,
+          51,
+          73
+        ]
+      },
+      "correct": true,
+      "used_for_training": false,
+      "elapsed_ms": 5.106000004161615
+    },
+    {
+      "name": "Digit 8",
+      "image": "dataset0to9/8/Eight_full (1229).jpg",
+      "category": "first_test_example",
+      "expected": 8,
+      "result": {
+        "digit": 8,
+        "confidence": 0.999887228012085,
+        "status": "8",
+        "reason": "accepted",
+        "bbox": [
+          9,
+          20,
+          54,
+          105
+        ]
+      },
+      "correct": true,
+      "used_for_training": false,
+      "elapsed_ms": 6.608899995626416
+    },
+    {
+      "name": "Digit 9",
+      "image": "dataset0to9/9/Nine_full (587).jpg",
+      "category": "first_test_example",
+      "expected": 9,
+      "result": {
+        "digit": 9,
+        "confidence": 0.999985933303833,
+        "status": "9",
+        "reason": "accepted",
+        "bbox": [
+          9,
+          29,
+          57,
+          84
+        ]
+      },
+      "correct": true,
+      "used_for_training": false,
+      "elapsed_ms": 5.680700000084471
+    },
+    {
+      "name": "Blank paper",
+      "image": "results/live_demo/negative_0.png",
+      "category": "controlled_negative",
+      "expected": null,
+      "result": {
+        "digit": null,
+        "confidence": 0.0,
+        "status": "No Digit Detected",
+        "reason": "low_contrast",
+        "bbox": null
+      },
+      "correct": true,
+      "used_for_training": false,
+      "elapsed_ms": 2.1974000046611764
+    },
+    {
+      "name": "Letter A",
+      "image": "results/live_demo/negative_1.png",
+      "category": "controlled_negative",
+      "expected": null,
+      "result": {
+        "digit": null,
+        "confidence": 0.0007284809253178537,
+        "status": "Unknown",
+        "reason": "rejection_gate",
+        "bbox": [
+          24,
+          16,
+          45,
+          49
+        ]
+      },
+      "correct": true,
+      "used_for_training": false,
+      "elapsed_ms": 11.993799998890609
+    },
+    {
+      "name": "Random noise",
+      "image": "results/live_demo/negative_2.png",
+      "category": "controlled_negative",
+      "expected": null,
+      "result": {
+        "digit": null,
+        "confidence": 3.596296301111579e-05,
+        "status": "Unknown",
+        "reason": "rejection_gate",
+        "bbox": [
+          0,
+          0,
+          96,
+          96
+        ]
+      },
+      "correct": true,
+      "used_for_training": false,
+      "elapsed_ms": 13.21069999539759
+    },
+    {
+      "name": "Triangle",
+      "image": "results/live_demo/negative_3.png",
+      "category": "controlled_negative",
+      "expected": null,
+      "result": {
+        "digit": null,
+        "confidence": 8.446243737125769e-05,
+        "status": "Unknown",
+        "reason": "rejection_gate",
+        "bbox": [
+          10,
+          11,
+          77,
+          72
+        ]
+      },
+      "correct": true,
+      "used_for_training": false,
+      "elapsed_ms": 6.489200000942219
+    },
+    {
+      "name": "Printed 9",
+      "image": "nine-706889_1280.jpg",
+      "category": "printed_reference",
+      "expected": 9,
+      "result": {
+        "digit": 9,
+        "confidence": 0.9891270995140076,
+        "status": "9",
+        "reason": "accepted",
+        "bbox": [
+          255,
+          142,
+          775,
+          992
+        ]
+      },
+      "correct": true,
+      "used_for_training": false,
+      "elapsed_ms": 116.27910000242991
+    },
+    {
+      "name": "Difficult digit 0",
+      "image": "dataset0to9/0/Zero_full (1998).jpg",
+      "category": "previous_failure_rerun",
+      "expected": 0,
+      "result": {
+        "digit": 0,
+        "confidence": 0.994479775428772,
+        "status": "0",
+        "reason": "accepted",
+        "bbox": [
+          10,
+          36,
+          46,
+          75
+        ]
+      },
+      "correct": true,
+      "used_for_training": false,
+      "elapsed_ms": 3.983000002335757
+    },
+    {
+      "name": "Difficult digit 4",
+      "image": "dataset0to9/4/Four_full (1437).jpg",
+      "category": "previous_failure_rerun",
+      "expected": 4,
+      "result": {
+        "digit": 4,
+        "confidence": 0.999083399772644,
+        "status": "4",
+        "reason": "accepted",
+        "bbox": [
+          25,
+          32,
+          51,
+          86
+        ]
+      },
+      "correct": true,
+      "used_for_training": true,
+      "elapsed_ms": 4.916999998386018
+    },
+    {
+      "name": "Difficult digit 9",
+      "image": "dataset0to9/9/Nine_full (1195).jpg",
+      "category": "previous_failure_rerun",
+      "expected": 9,
+      "result": {
+        "digit": 9,
+        "confidence": 0.9810400009155273,
+        "status": "9",
+        "reason": "accepted",
+        "bbox": [
+          0,
+          36,
+          67,
+          99
+        ]
+      },
+      "correct": true,
+      "used_for_training": true,
+      "elapsed_ms": 6.728799999109469
+    }
+  ],
+  "note": "This is a visual demonstration, not a new benchmark. Probabilities do not prove digit presence. Model and thresholds remain unchanged."
+}

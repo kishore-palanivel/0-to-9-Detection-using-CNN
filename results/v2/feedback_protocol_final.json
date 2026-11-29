@@ -1,0 +1,11 @@
+{
+  "feedback_examples": [
+    "dataset0to9/9/Nine_full (1195).jpg",
+    "dataset0to9/4/Four_full (1437).jpg"
+  ],
+  "moved_group_rows": 1,
+  "test_cache_unchanged": true,
+  "parent_test_sha256": "7ba18358ff2a70a5d80eaafe91d306a63efd3faeeedfd824ef75cfdef44c5de7",
+  "removed_stress_examples": 0,
+  "manifest_sha256": "393936c073e48c0d9bb12d70432a307c97dd215302df46368d57719ca32fda3c"
+}

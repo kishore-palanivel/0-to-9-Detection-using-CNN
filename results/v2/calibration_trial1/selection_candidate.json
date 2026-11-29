@@ -1,0 +1,2508 @@
+{
+  "selected": {
+    "mode": "tta3",
+    "shape_weight": 0.15,
+    "shape_max_neural_probability": 1.0,
+    "score": [
+      true,
+      0.967576411177211,
+      -0.001050924432190381,
+      -0.004335260115606936
+    ],
+    "calibration": "models\\v2\\calibration_candidate_tta3_1.json",
+    "validation": {
+      "confidence": 0.0,
+      "per_class_confidence_thresholds": [
+        0.0,
+        0.99,
+        0.9,
+        0.0,
+        0.9,
+        0.0,
+        0.8,
+        0.975,
+        0.7,
+        0.5
+      ],
+      "margin": 0.0,
+      "distance": 16.0,
+      "false_positive_rate": 0.004335260115606936,
+      "false_positive_upper95": 0.009426228822419482,
+      "weighted_correct_accept_rate": 0.9707291844737822,
+      "weighted_wrong_accept_rate": 0.001050924432190381,
+      "domains": {
+        "local": {
+          "correct_accept_rate": 0.9711771844660194,
+          "wrong_accept_rate": 0.00212378640776699,
+          "rejection_rate": 0.02669902912621359
+        },
+        "mnist": {
+          "correct_accept_rate": 0.959214501510574,
+          "wrong_accept_rate": 0.0010070493454179255,
+          "rejection_rate": 0.039778449144008056
+        },
+        "printed": {
+          "correct_accept_rate": 0.9974874371859297,
+          "wrong_accept_rate": 0.0,
+          "rejection_rate": 0.002512562814070352
+        },
+        "stress": {
+          "correct_accept_rate": 0.9688888888888889,
+          "wrong_accept_rate": 0.0,
+          "rejection_rate": 0.03111111111111111
+        }
+      },
+      "negative_categories": {
+        "rectangle": 0.0,
+        "cross": 0.0,
+        "texture": 0.014925373134328358,
+        "noise": 0.0,
+        "alphabet": 0.0044444444444444444,
+        "triangle": 0.0,
+        "multiple_digits": 0.0,
+        "dots": 0.08
+      },
+      "feasible": true,
+      "shape_weight": 0.15,
+      "shape_max_neural_probability": 1.0,
+      "threshold_policy": "per_class"
+    }
+  },
+  "candidates": [
+    {
+      "mode": "single",
+      "shape_weight": 0.0,
+      "shape_max_neural_probability": 1.0,
+      "score": [
+        true,
+        0.965644819562178,
+        -0.0011516293667321736,
+        -0.004335260115606936
+      ],
+      "calibration": "models\\v2\\calibration_candidate_single_0.json",
+      "validation": {
+        "confidence": 0.0,
+        "per_class_confidence_thresholds": [
+          0.7,
+          0.975,
+          0.9,
+          0.0,
+          0.9,
+          0.5,
+          0.9,
+          0.95,
+          0.7,
+          0.9
+        ],
+        "margin": 0.0,
+        "distance": 16.0,
+        "false_positive_rate": 0.004335260115606936,
+        "false_positive_upper95": 0.009426228822419482,
+        "weighted_correct_accept_rate": 0.9690997076623745,
+        "weighted_wrong_accept_rate": 0.0011516293667321736,
+        "domains": {
+          "local": {
+            "correct_accept_rate": 0.9690533980582524,
+            "wrong_accept_rate": 0.00212378640776699,
+            "rejection_rate": 0.028822815533980584
+          },
+          "mnist": {
+            "correct_accept_rate": 0.9607250755287009,
+            "wrong_accept_rate": 0.0015105740181268882,
+            "rejection_rate": 0.0377643504531722
+          },
+          "printed": {
+            "correct_accept_rate": 1.0,
+            "wrong_accept_rate": 0.0,
+            "rejection_rate": 0.0
+          },
+          "stress": {
+            "correct_accept_rate": 0.9644444444444444,
+            "wrong_accept_rate": 0.0,
+            "rejection_rate": 0.035555555555555556
+          }
+        },
+        "negative_categories": {
+          "rectangle": 0.0,
+          "cross": 0.0,
+          "texture": 0.014925373134328358,
+          "noise": 0.0,
+          "alphabet": 0.008888888888888889,
+          "triangle": 0.0,
+          "multiple_digits": 0.0,
+          "dots": 0.04
+        },
+        "feasible": true,
+        "shape_weight": 0.0,
+        "shape_max_neural_probability": 1.0,
+        "threshold_policy": "per_class"
+      }
+    },
+    {
+      "mode": "single",
+      "shape_weight": 0.15,
+      "shape_max_neural_probability": 1.0,
+      "score": [
+        true,
+        0.9658860397422147,
+        -0.0011516293667321736,
+        -0.004335260115606936
+      ],
+      "calibration": "models\\v2\\calibration_candidate_single_1.json",
+      "validation": {
+        "confidence": 0.0,
+        "per_class_confidence_thresholds": [
+          0.7,
+          0.99,
+          0.9,
+          0.0,
+          0.9,
+          0.0,
+          0.8,
+          0.95,
+          0.7,
+          0.5
+        ],
+        "margin": 0.0,
+        "distance": 16.0,
+        "false_positive_rate": 0.004335260115606936,
+        "false_positive_upper95": 0.009426228822419482,
+        "weighted_correct_accept_rate": 0.9693409278424112,
+        "weighted_wrong_accept_rate": 0.0011516293667321736,
+        "domains": {
+          "local": {
+            "correct_accept_rate": 0.9699635922330098,
+            "wrong_accept_rate": 0.00212378640776699,
+            "rejection_rate": 0.027912621359223302
+          },
+          "mnist": {
+            "correct_accept_rate": 0.9572004028197382,
+            "wrong_accept_rate": 0.0015105740181268882,
+            "rejection_rate": 0.041289023162134945
+          },
+          "printed": {
+            "correct_accept_rate": 0.9974874371859297,
+            "wrong_accept_rate": 0.0,
+            "rejection_rate": 0.002512562814070352
+          },
+          "stress": {
+            "correct_accept_rate": 0.9672222222222222,
+            "wrong_accept_rate": 0.0,
+            "rejection_rate": 0.03277777777777778
+          }
+        },
+        "negative_categories": {
+          "rectangle": 0.0,
+          "cross": 0.0,
+          "texture": 0.009950248756218905,
+          "noise": 0.0,
+          "alphabet": 0.008888888888888889,
+          "triangle": 0.0,
+          "multiple_digits": 0.0,
+          "dots": 0.08
+        },
+        "feasible": true,
+        "shape_weight": 0.15,
+        "shape_max_neural_probability": 1.0,
+        "threshold_policy": "per_class"
+      }
+    },
+    {
+      "mode": "single",
+      "shape_weight": 0.15,
+      "shape_max_neural_probability": 0.9,
+      "score": [
+        true,
+        0.9658457552381231,
+        -0.0011516293667321736,
+        -0.004335260115606936
+      ],
+      "calibration": "models\\v2\\calibration_candidate_single_2.json",
+      "validation": {
+        "confidence": 0.0,
+        "per_class_confidence_thresholds": [
+          0.7,
+          0.975,
+          0.9,
+          0.0,
+          0.9,
+          0.0,
+          0.8,
+          0.95,
+          0.7,
+          0.95
+        ],
+        "margin": 0.0,
+        "distance": 16.0,
+        "false_positive_rate": 0.004335260115606936,
+        "false_positive_upper95": 0.009426228822419482,
+        "weighted_correct_accept_rate": 0.9693006433383197,
+        "weighted_wrong_accept_rate": 0.0011516293667321736,
+        "domains": {
+          "local": {
+            "correct_accept_rate": 0.9699635922330098,
+            "wrong_accept_rate": 0.00212378640776699,
+            "rejection_rate": 0.027912621359223302
+          },
+          "mnist": {
+            "correct_accept_rate": 0.9632426988922457,
+            "wrong_accept_rate": 0.0015105740181268882,
+            "rejection_rate": 0.035246727089627394
+          },
+          "printed": {
+            "correct_accept_rate": 1.0,
+            "wrong_accept_rate": 0.0,
+            "rejection_rate": 0.0
+          },
+          "stress": {
+            "correct_accept_rate": 0.9622222222222222,
+            "wrong_accept_rate": 0.0,
+            "rejection_rate": 0.03777777777777778
+          }
+        },
+        "negative_categories": {
+          "rectangle": 0.0,
+          "cross": 0.0,
+          "texture": 0.014925373134328358,
+          "noise": 0.0,
+          "alphabet": 0.008888888888888889,
+          "triangle": 0.0,
+          "multiple_digits": 0.0,
+          "dots": 0.04
+        },
+        "feasible": true,
+        "shape_weight": 0.15,
+        "shape_max_neural_probability": 0.9,
+        "threshold_policy": "per_class"
+      }
+    },
+    {
+      "mode": "single",
+      "shape_weight": 0.15,
+      "shape_max_neural_probability": 0.95,
+      "score": [
+        true,
+        0.9660124219047899,
+        -0.0012523343012739662,
+        -0.004335260115606936
+      ],
+      "calibration": "models\\v2\\calibration_candidate_single_3.json",
+      "validation": {
+        "confidence": 0.0,
+        "per_class_confidence_thresholds": [
+          0.7,
+          0.975,
+          0.9,
+          0.0,
+          0.9,
+          0.0,
+          0.8,
+          0.95,
+          0.7,
+          0.95
+        ],
+        "margin": 0.0,
+        "distance": 16.0,
+        "false_positive_rate": 0.004335260115606936,
+        "false_positive_upper95": 0.009426228822419482,
+        "weighted_correct_accept_rate": 0.9697694248086117,
+        "weighted_wrong_accept_rate": 0.0012523343012739662,
+        "domains": {
+          "local": {
+            "correct_accept_rate": 0.9699635922330098,
+            "wrong_accept_rate": 0.00212378640776699,
+            "rejection_rate": 0.027912621359223302
+          },
+          "mnist": {
+            "correct_accept_rate": 0.9647532729103726,
+            "wrong_accept_rate": 0.002014098690835851,
+            "rejection_rate": 0.03323262839879154
+          },
+          "printed": {
+            "correct_accept_rate": 1.0,
+            "wrong_accept_rate": 0.0,
+            "rejection_rate": 0.0
+          },
+          "stress": {
+            "correct_accept_rate": 0.9627777777777777,
+            "wrong_accept_rate": 0.0,
+            "rejection_rate": 0.03722222222222222
+          }
+        },
+        "negative_categories": {
+          "rectangle": 0.0,
+          "cross": 0.0,
+          "texture": 0.014925373134328358,
+          "noise": 0.0,
+          "alphabet": 0.008888888888888889,
+          "triangle": 0.0,
+          "multiple_digits": 0.0,
+          "dots": 0.04
+        },
+        "feasible": true,
+        "shape_weight": 0.15,
+        "shape_max_neural_probability": 0.95,
+        "threshold_policy": "per_class"
+      }
+    },
+    {
+      "mode": "single",
+      "shape_weight": 0.3,
+      "shape_max_neural_probability": 1.0,
+      "score": [
+        true,
+        0.9597348845686209,
+        -0.0009542183634959278,
+        -0.004335260115606936
+      ],
+      "calibration": "models\\v2\\calibration_candidate_single_4.json",
+      "validation": {
+        "confidence": 0.0,
+        "per_class_confidence_thresholds": [
+          0.7,
+          0.99,
+          0.9,
+          0.0,
+          0.95,
+          0.7,
+          0.8,
+          0.95,
+          0.5,
+          0.95
+        ],
+        "margin": 0.15,
+        "distance": 16.0,
+        "false_positive_rate": 0.004335260115606936,
+        "false_positive_upper95": 0.009426228822419482,
+        "weighted_correct_accept_rate": 0.9625975396591087,
+        "weighted_wrong_accept_rate": 0.0009542183634959278,
+        "domains": {
+          "local": {
+            "correct_accept_rate": 0.9641990291262136,
+            "wrong_accept_rate": 0.0012135922330097086,
+            "rejection_rate": 0.0345873786407767
+          },
+          "mnist": {
+            "correct_accept_rate": 0.9541792547834844,
+            "wrong_accept_rate": 0.0015105740181268882,
+            "rejection_rate": 0.044310171198388724
+          },
+          "printed": {
+            "correct_accept_rate": 0.9974874371859297,
+            "wrong_accept_rate": 0.0,
+            "rejection_rate": 0.002512562814070352
+          },
+          "stress": {
+            "correct_accept_rate": 0.9544444444444444,
+            "wrong_accept_rate": 0.0005555555555555556,
+            "rejection_rate": 0.045
+          }
+        },
+        "negative_categories": {
+          "rectangle": 0.0,
+          "cross": 0.0,
+          "texture": 0.014925373134328358,
+          "noise": 0.0,
+          "alphabet": 0.008888888888888889,
+          "triangle": 0.0,
+          "multiple_digits": 0.0,
+          "dots": 0.04
+        },
+        "feasible": true,
+        "shape_weight": 0.3,
+        "shape_max_neural_probability": 1.0,
+        "threshold_policy": "per_class"
+      }
+    },
+    {
+      "mode": "single",
+      "shape_weight": 0.3,
+      "shape_max_neural_probability": 0.9,
+      "score": [
+        true,
+        0.9658171032176693,
+        -0.0009089109201302321,
+        -0.004335260115606936
+      ],
+      "calibration": "models\\v2\\calibration_candidate_single_5.json",
+      "validation": {
+        "confidence": 0.0,
+        "per_class_confidence_thresholds": [
+          0.7,
+          0.975,
+          0.9,
+          0.0,
+          0.9,
+          0.0,
+          0.9,
+          0.95,
+          0.0,
+          0.95
+        ],
+        "margin": 0.3,
+        "distance": 16.0,
+        "false_positive_rate": 0.004335260115606936,
+        "false_positive_upper95": 0.009426228822419482,
+        "weighted_correct_accept_rate": 0.96854383597806,
+        "weighted_wrong_accept_rate": 0.0009089109201302321,
+        "domains": {
+          "local": {
+            "correct_accept_rate": 0.9696601941747572,
+            "wrong_accept_rate": 0.001516990291262136,
+            "rejection_rate": 0.028822815533980584
+          },
+          "mnist": {
+            "correct_accept_rate": 0.9617321248741189,
+            "wrong_accept_rate": 0.0015105740181268882,
+            "rejection_rate": 0.03675730110775428
+          },
+          "printed": {
+            "correct_accept_rate": 1.0,
+            "wrong_accept_rate": 0.0,
+            "rejection_rate": 0.0
+          },
+          "stress": {
+            "correct_accept_rate": 0.9611111111111111,
+            "wrong_accept_rate": 0.0,
+            "rejection_rate": 0.03888888888888889
+          }
+        },
+        "negative_categories": {
+          "rectangle": 0.0,
+          "cross": 0.0,
+          "texture": 0.014925373134328358,
+          "noise": 0.0,
+          "alphabet": 0.008888888888888889,
+          "triangle": 0.0,
+          "multiple_digits": 0.0,
+          "dots": 0.04
+        },
+        "feasible": true,
+        "shape_weight": 0.3,
+        "shape_max_neural_probability": 0.9,
+        "threshold_policy": "per_class"
+      }
+    },
+    {
+      "mode": "single",
+      "shape_weight": 0.3,
+      "shape_max_neural_probability": 0.95,
+      "score": [
+        true,
+        0.9663513722269478,
+        -0.001342949188005358,
+        -0.004335260115606936
+      ],
+      "calibration": "models\\v2\\calibration_candidate_single_6.json",
+      "validation": {
+        "confidence": 0.0,
+        "per_class_confidence_thresholds": [
+          0.7,
+          0.975,
+          0.8,
+          0.0,
+          0.9,
+          0.0,
+          0.8,
+          0.95,
+          0.0,
+          0.95
+        ],
+        "margin": 0.3,
+        "distance": 16.0,
+        "false_positive_rate": 0.004335260115606936,
+        "false_positive_upper95": 0.009426228822419482,
+        "weighted_correct_accept_rate": 0.9703802197909639,
+        "weighted_wrong_accept_rate": 0.001342949188005358,
+        "domains": {
+          "local": {
+            "correct_accept_rate": 0.9705703883495146,
+            "wrong_accept_rate": 0.001516990291262136,
+            "rejection_rate": 0.027912621359223302
+          },
+          "mnist": {
+            "correct_accept_rate": 0.9657603222557906,
+            "wrong_accept_rate": 0.002014098690835851,
+            "rejection_rate": 0.032225579053373615
+          },
+          "printed": {
+            "correct_accept_rate": 1.0,
+            "wrong_accept_rate": 0.0,
+            "rejection_rate": 0.0
+          },
+          "stress": {
+            "correct_accept_rate": 0.9633333333333334,
+            "wrong_accept_rate": 0.0011111111111111111,
+            "rejection_rate": 0.035555555555555556
+          }
+        },
+        "negative_categories": {
+          "rectangle": 0.0,
+          "cross": 0.0,
+          "texture": 0.014925373134328358,
+          "noise": 0.0,
+          "alphabet": 0.008888888888888889,
+          "triangle": 0.0,
+          "multiple_digits": 0.0,
+          "dots": 0.04
+        },
+        "feasible": true,
+        "shape_weight": 0.3,
+        "shape_max_neural_probability": 0.95,
+        "threshold_policy": "per_class"
+      }
+    },
+    {
+      "mode": "single",
+      "shape_weight": 0.45,
+      "shape_max_neural_probability": 1.0,
+      "score": [
+        true,
+        0.956443192408822,
+        -0.0017070268579082704,
+        -0.004335260115606936
+      ],
+      "calibration": "models\\v2\\calibration_candidate_single_7.json",
+      "validation": {
+        "confidence": 0.0,
+        "per_class_confidence_thresholds": [
+          0.8,
+          0.995,
+          0.8,
+          0.7,
+          0.95,
+          0.9,
+          0.7,
+          0.95,
+          0.0,
+          0.0
+        ],
+        "margin": 0.15,
+        "distance": 16.0,
+        "false_positive_rate": 0.004335260115606936,
+        "false_positive_upper95": 0.009426228822419482,
+        "weighted_correct_accept_rate": 0.9615642729825469,
+        "weighted_wrong_accept_rate": 0.0017070268579082704,
+        "domains": {
+          "local": {
+            "correct_accept_rate": 0.9629854368932039,
+            "wrong_accept_rate": 0.0024271844660194173,
+            "rejection_rate": 0.0345873786407767
+          },
+          "mnist": {
+            "correct_accept_rate": 0.945619335347432,
+            "wrong_accept_rate": 0.002014098690835851,
+            "rejection_rate": 0.05236656596173213
+          },
+          "printed": {
+            "correct_accept_rate": 0.992462311557789,
+            "wrong_accept_rate": 0.0,
+            "rejection_rate": 0.007537688442211055
+          },
+          "stress": {
+            "correct_accept_rate": 0.96,
+            "wrong_accept_rate": 0.0011111111111111111,
+            "rejection_rate": 0.03888888888888889
+          }
+        },
+        "negative_categories": {
+          "rectangle": 0.0,
+          "cross": 0.0,
+          "texture": 0.009950248756218905,
+          "noise": 0.0,
+          "alphabet": 0.008888888888888889,
+          "triangle": 0.0,
+          "multiple_digits": 0.0,
+          "dots": 0.08
+        },
+        "feasible": true,
+        "shape_weight": 0.45,
+        "shape_max_neural_probability": 1.0,
+        "threshold_policy": "per_class"
+      }
+    },
+    {
+      "mode": "single",
+      "shape_weight": 0.45,
+      "shape_max_neural_probability": 0.9,
+      "score": [
+        true,
+        0.9674943341252847,
+        -0.0010755775867968987,
+        -0.004335260115606936
+      ],
+      "calibration": "models\\v2\\calibration_candidate_single_8.json",
+      "validation": {
+        "confidence": 0.0,
+        "per_class_confidence_thresholds": [
+          0.8,
+          0.975,
+          0.8,
+          0.0,
+          0.95,
+          0.8,
+          0.9,
+          0.95,
+          0.0,
+          0.9
+        ],
+        "margin": 0.15,
+        "distance": 16.0,
+        "false_positive_rate": 0.004335260115606936,
+        "false_positive_upper95": 0.009426228822419482,
+        "weighted_correct_accept_rate": 0.9707210668856754,
+        "weighted_wrong_accept_rate": 0.0010755775867968987,
+        "domains": {
+          "local": {
+            "correct_accept_rate": 0.9693567961165048,
+            "wrong_accept_rate": 0.001516990291262136,
+            "rejection_rate": 0.02912621359223301
+          },
+          "mnist": {
+            "correct_accept_rate": 0.9607250755287009,
+            "wrong_accept_rate": 0.0015105740181268882,
+            "rejection_rate": 0.0377643504531722
+          },
+          "printed": {
+            "correct_accept_rate": 1.0,
+            "wrong_accept_rate": 0.0,
+            "rejection_rate": 0.0
+          },
+          "stress": {
+            "correct_accept_rate": 0.9694444444444444,
+            "wrong_accept_rate": 0.0005555555555555556,
+            "rejection_rate": 0.03
+          }
+        },
+        "negative_categories": {
+          "rectangle": 0.0,
+          "cross": 0.0,
+          "texture": 0.014925373134328358,
+          "noise": 0.0,
+          "alphabet": 0.008888888888888889,
+          "triangle": 0.0,
+          "multiple_digits": 0.0,
+          "dots": 0.04
+        },
+        "feasible": true,
+        "shape_weight": 0.45,
+        "shape_max_neural_probability": 0.9,
+        "threshold_policy": "per_class"
+      }
+    },
+    {
+      "mode": "single",
+      "shape_weight": 0.45,
+      "shape_max_neural_probability": 0.95,
+      "score": [
+        true,
+        0.9599896459683805,
+        -0.0012976417446396622,
+        -0.004335260115606936
+      ],
+      "calibration": "models\\v2\\calibration_candidate_single_9.json",
+      "validation": {
+        "confidence": 0.0,
+        "per_class_confidence_thresholds": [
+          0.8,
+          0.99,
+          0.8,
+          0.0,
+          0.95,
+          0.8,
+          0.9,
+          0.9,
+          0.0,
+          0.5
+        ],
+        "margin": 0.15,
+        "distance": 16.0,
+        "false_positive_rate": 0.004335260115606936,
+        "false_positive_upper95": 0.009426228822419482,
+        "weighted_correct_accept_rate": 0.9638825712022996,
+        "weighted_wrong_accept_rate": 0.0012976417446396622,
+        "domains": {
+          "local": {
+            "correct_accept_rate": 0.9654126213592233,
+            "wrong_accept_rate": 0.0018203883495145632,
+            "rejection_rate": 0.032766990291262135
+          },
+          "mnist": {
+            "correct_accept_rate": 0.9410876132930514,
+            "wrong_accept_rate": 0.002014098690835851,
+            "rejection_rate": 0.05689828801611279
+          },
+          "printed": {
+            "correct_accept_rate": 1.0,
+            "wrong_accept_rate": 0.0,
+            "rejection_rate": 0.0
+          },
+          "stress": {
+            "correct_accept_rate": 0.965,
+            "wrong_accept_rate": 0.0005555555555555556,
+            "rejection_rate": 0.034444444444444444
+          }
+        },
+        "negative_categories": {
+          "rectangle": 0.0,
+          "cross": 0.0,
+          "texture": 0.009950248756218905,
+          "noise": 0.0,
+          "alphabet": 0.008888888888888889,
+          "triangle": 0.0,
+          "multiple_digits": 0.0,
+          "dots": 0.08
+        },
+        "feasible": true,
+        "shape_weight": 0.45,
+        "shape_max_neural_probability": 0.95,
+        "threshold_policy": "per_class"
+      }
+    },
+    {
+      "mode": "single",
+      "shape_weight": 0.6,
+      "shape_max_neural_probability": 1.0,
+      "score": [
+        true,
+        0.9375831112464521,
+        -0.0005654875389864977,
+        -0.004335260115606936
+      ],
+      "calibration": "models\\v2\\calibration_candidate_single_10.json",
+      "validation": {
+        "confidence": 0.0,
+        "per_class_confidence_thresholds": [
+          0.9,
+          0.995,
+          0.9,
+          0.0,
+          0.975,
+          0.95,
+          0.0,
+          0.8,
+          0.975,
+          0.9
+        ],
+        "margin": 0.0,
+        "distance": 4.0,
+        "false_positive_rate": 0.004335260115606936,
+        "false_positive_upper95": 0.009426228822419482,
+        "weighted_correct_accept_rate": 0.9392795738634117,
+        "weighted_wrong_accept_rate": 0.0005654875389864977,
+        "domains": {
+          "local": {
+            "correct_accept_rate": 0.9408373786407767,
+            "wrong_accept_rate": 0.0009101941747572816,
+            "rejection_rate": 0.05825242718446602
+          },
+          "mnist": {
+            "correct_accept_rate": 0.9164149043303121,
+            "wrong_accept_rate": 0.0010070493454179255,
+            "rejection_rate": 0.08257804632426989
+          },
+          "printed": {
+            "correct_accept_rate": 0.9899497487437185,
+            "wrong_accept_rate": 0.0,
+            "rejection_rate": 0.010050251256281407
+          },
+          "stress": {
+            "correct_accept_rate": 0.9355555555555556,
+            "wrong_accept_rate": 0.0,
+            "rejection_rate": 0.06444444444444444
+          }
+        },
+        "negative_categories": {
+          "rectangle": 0.0,
+          "cross": 0.0,
+          "texture": 0.014925373134328358,
+          "noise": 0.0,
+          "alphabet": 0.013333333333333334,
+          "triangle": 0.0,
+          "multiple_digits": 0.0,
+          "dots": 0.0
+        },
+        "feasible": true,
+        "shape_weight": 0.6,
+        "shape_max_neural_probability": 1.0,
+        "threshold_policy": "per_class"
+      }
+    },
+    {
+      "mode": "single",
+      "shape_weight": 0.6,
+      "shape_max_neural_probability": 0.9,
+      "score": [
+        true,
+        0.9646649898806205,
+        -0.0007321542056531644,
+        -0.004335260115606936
+      ],
+      "calibration": "models\\v2\\calibration_candidate_single_11.json",
+      "validation": {
+        "confidence": 0.0,
+        "per_class_confidence_thresholds": [
+          0.9,
+          0.975,
+          0.9,
+          0.0,
+          0.95,
+          0.9,
+          0.9,
+          0.95,
+          0.8,
+          0.9
+        ],
+        "margin": 0.15,
+        "distance": 16.0,
+        "false_positive_rate": 0.004335260115606936,
+        "false_positive_upper95": 0.009426228822419482,
+        "weighted_correct_accept_rate": 0.96686145249758,
+        "weighted_wrong_accept_rate": 0.0007321542056531644,
+        "domains": {
+          "local": {
+            "correct_accept_rate": 0.9663228155339806,
+            "wrong_accept_rate": 0.0009101941747572816,
+            "rejection_rate": 0.032766990291262135
+          },
+          "mnist": {
+            "correct_accept_rate": 0.9516616314199395,
+            "wrong_accept_rate": 0.0010070493454179255,
+            "rejection_rate": 0.0473313192346425
+          },
+          "printed": {
+            "correct_accept_rate": 1.0,
+            "wrong_accept_rate": 0.0,
+            "rejection_rate": 0.0
+          },
+          "stress": {
+            "correct_accept_rate": 0.9666666666666667,
+            "wrong_accept_rate": 0.0005555555555555556,
+            "rejection_rate": 0.03277777777777778
+          }
+        },
+        "negative_categories": {
+          "rectangle": 0.0,
+          "cross": 0.0,
+          "texture": 0.014925373134328358,
+          "noise": 0.0,
+          "alphabet": 0.008888888888888889,
+          "triangle": 0.0,
+          "multiple_digits": 0.0,
+          "dots": 0.04
+        },
+        "feasible": true,
+        "shape_weight": 0.6,
+        "shape_max_neural_probability": 0.9,
+        "threshold_policy": "per_class"
+      }
+    },
+    {
+      "mode": "single",
+      "shape_weight": 0.6,
+      "shape_max_neural_probability": 0.95,
+      "score": [
+        true,
+        0.9555530216368952,
+        -0.0010096158546720247,
+        -0.004335260115606936
+      ],
+      "calibration": "models\\v2\\calibration_candidate_single_12.json",
+      "validation": {
+        "confidence": 0.0,
+        "per_class_confidence_thresholds": [
+          0.7,
+          0.99,
+          0.9,
+          0.0,
+          0.95,
+          0.9,
+          0.95,
+          0.95,
+          0.8,
+          0.0
+        ],
+        "margin": 0.15,
+        "distance": 16.0,
+        "false_positive_rate": 0.004335260115606936,
+        "false_positive_upper95": 0.009426228822419482,
+        "weighted_correct_accept_rate": 0.9585818692009113,
+        "weighted_wrong_accept_rate": 0.0010096158546720247,
+        "domains": {
+          "local": {
+            "correct_accept_rate": 0.962378640776699,
+            "wrong_accept_rate": 0.001516990291262136,
+            "rejection_rate": 0.03610436893203883
+          },
+          "mnist": {
+            "correct_accept_rate": 0.9264853977844915,
+            "wrong_accept_rate": 0.002014098690835851,
+            "rejection_rate": 0.07150050352467271
+          },
+          "printed": {
+            "correct_accept_rate": 1.0,
+            "wrong_accept_rate": 0.0,
+            "rejection_rate": 0.0
+          },
+          "stress": {
+            "correct_accept_rate": 0.9611111111111111,
+            "wrong_accept_rate": 0.0,
+            "rejection_rate": 0.03888888888888889
+          }
+        },
+        "negative_categories": {
+          "rectangle": 0.0,
+          "cross": 0.0,
+          "texture": 0.004975124378109453,
+          "noise": 0.0,
+          "alphabet": 0.013333333333333334,
+          "triangle": 0.0,
+          "multiple_digits": 0.0,
+          "dots": 0.08
+        },
+        "feasible": true,
+        "shape_weight": 0.6,
+        "shape_max_neural_probability": 0.95,
+        "threshold_policy": "per_class"
+      }
+    },
+    {
+      "mode": "single",
+      "shape_weight": 1.0,
+      "shape_max_neural_probability": 1.0,
+      "score": [
+        true,
+        0.8640221151662162,
+        -0.0010096158546720247,
+        -0.004335260115606936
+      ],
+      "calibration": "models\\v2\\calibration_candidate_single_13.json",
+      "validation": {
+        "confidence": 0.0,
+        "per_class_confidence_thresholds": [
+          0.9,
+          0.999,
+          0.975,
+          0.0,
+          0.99,
+          0.7,
+          0.0,
+          0.0,
+          0.0,
+          0.5
+        ],
+        "margin": 0.0,
+        "distance": 4.0,
+        "false_positive_rate": 0.004335260115606936,
+        "false_positive_upper95": 0.009426228822419482,
+        "weighted_correct_accept_rate": 0.8670509627302323,
+        "weighted_wrong_accept_rate": 0.0010096158546720247,
+        "domains": {
+          "local": {
+            "correct_accept_rate": 0.8768203883495146,
+            "wrong_accept_rate": 0.001516990291262136,
+            "rejection_rate": 0.1216626213592233
+          },
+          "mnist": {
+            "correct_accept_rate": 0.8071500503524672,
+            "wrong_accept_rate": 0.002014098690835851,
+            "rejection_rate": 0.1908358509566969
+          },
+          "printed": {
+            "correct_accept_rate": 0.9522613065326633,
+            "wrong_accept_rate": 0.0,
+            "rejection_rate": 0.04773869346733668
+          },
+          "stress": {
+            "correct_accept_rate": 0.8655555555555555,
+            "wrong_accept_rate": 0.0,
+            "rejection_rate": 0.13444444444444445
+          }
+        },
+        "negative_categories": {
+          "rectangle": 0.0,
+          "cross": 0.0,
+          "texture": 0.0,
+          "noise": 0.0,
+          "alphabet": 0.022222222222222223,
+          "triangle": 0.0,
+          "multiple_digits": 0.0,
+          "dots": 0.04
+        },
+        "feasible": true,
+        "shape_weight": 1.0,
+        "shape_max_neural_probability": 1.0,
+        "threshold_policy": "per_class"
+      }
+    },
+    {
+      "mode": "single",
+      "shape_weight": 1.0,
+      "shape_max_neural_probability": 0.9,
+      "score": [
+        true,
+        0.94574663673671,
+        -0.0005654875389864977,
+        -0.004335260115606936
+      ],
+      "calibration": "models\\v2\\calibration_candidate_single_14.json",
+      "validation": {
+        "confidence": 0.0,
+        "per_class_confidence_thresholds": [
+          0.8,
+          0.99,
+          0.8,
+          0.0,
+          0.975,
+          0.95,
+          0.0,
+          0.95,
+          0.8,
+          0.7
+        ],
+        "margin": 0.0,
+        "distance": 4.0,
+        "false_positive_rate": 0.004335260115606936,
+        "false_positive_upper95": 0.009426228822419482,
+        "weighted_correct_accept_rate": 0.9474430993536695,
+        "weighted_wrong_accept_rate": 0.0005654875389864977,
+        "domains": {
+          "local": {
+            "correct_accept_rate": 0.9529733009708737,
+            "wrong_accept_rate": 0.0009101941747572816,
+            "rejection_rate": 0.04611650485436893
+          },
+          "mnist": {
+            "correct_accept_rate": 0.9083585095669687,
+            "wrong_accept_rate": 0.0010070493454179255,
+            "rejection_rate": 0.09063444108761329
+          },
+          "printed": {
+            "correct_accept_rate": 0.9974874371859297,
+            "wrong_accept_rate": 0.0,
+            "rejection_rate": 0.002512562814070352
+          },
+          "stress": {
+            "correct_accept_rate": 0.9494444444444444,
+            "wrong_accept_rate": 0.0,
+            "rejection_rate": 0.050555555555555555
+          }
+        },
+        "negative_categories": {
+          "rectangle": 0.0,
+          "cross": 0.0,
+          "texture": 0.0,
+          "noise": 0.0,
+          "alphabet": 0.022222222222222223,
+          "triangle": 0.0,
+          "multiple_digits": 0.0,
+          "dots": 0.04
+        },
+        "feasible": true,
+        "shape_weight": 1.0,
+        "shape_max_neural_probability": 0.9,
+        "threshold_policy": "per_class"
+      }
+    },
+    {
+      "mode": "single",
+      "shape_weight": 1.0,
+      "shape_max_neural_probability": 0.95,
+      "score": [
+        true,
+        0.9426336295818301,
+        -0.0007875516968292611,
+        -0.004335260115606936
+      ],
+      "calibration": "models\\v2\\calibration_candidate_single_15.json",
+      "validation": {
+        "confidence": 0.0,
+        "per_class_confidence_thresholds": [
+          0.95,
+          0.975,
+          0.975,
+          0.0,
+          0.975,
+          0.95,
+          0.0,
+          0.7,
+          0.8,
+          0.7
+        ],
+        "margin": 0.0,
+        "distance": 4.0,
+        "false_positive_rate": 0.004335260115606936,
+        "false_positive_upper95": 0.009426228822419482,
+        "weighted_correct_accept_rate": 0.9449962846723179,
+        "weighted_wrong_accept_rate": 0.0007875516968292611,
+        "domains": {
+          "local": {
+            "correct_accept_rate": 0.9472087378640777,
+            "wrong_accept_rate": 0.0012135922330097086,
+            "rejection_rate": 0.05157766990291262
+          },
+          "mnist": {
+            "correct_accept_rate": 0.9138972809667674,
+            "wrong_accept_rate": 0.0015105740181268882,
+            "rejection_rate": 0.08459214501510574
+          },
+          "printed": {
+            "correct_accept_rate": 1.0,
+            "wrong_accept_rate": 0.0,
+            "rejection_rate": 0.0
+          },
+          "stress": {
+            "correct_accept_rate": 0.9444444444444444,
+            "wrong_accept_rate": 0.0,
+            "rejection_rate": 0.05555555555555555
+          }
+        },
+        "negative_categories": {
+          "rectangle": 0.0,
+          "cross": 0.0,
+          "texture": 0.009950248756218905,
+          "noise": 0.0,
+          "alphabet": 0.013333333333333334,
+          "triangle": 0.0,
+          "multiple_digits": 0.0,
+          "dots": 0.04
+        },
+        "feasible": true,
+        "shape_weight": 1.0,
+        "shape_max_neural_probability": 0.95,
+        "threshold_policy": "per_class"
+      }
+    },
+    {
+      "mode": "tta3",
+      "shape_weight": 0.0,
+      "shape_max_neural_probability": 1.0,
+      "score": [
+        true,
+        0.9650708503211803,
+        -0.0009089109201302321,
+        -0.004335260115606936
+      ],
+      "calibration": "models\\v2\\calibration_candidate_tta3_0.json",
+      "validation": {
+        "confidence": 0.0,
+        "per_class_confidence_thresholds": [
+          0.0,
+          0.99,
+          0.7,
+          0.0,
+          0.9,
+          0.7,
+          0.9,
+          0.975,
+          0.0,
+          0.0
+        ],
+        "margin": 0.15,
+        "distance": 16.0,
+        "false_positive_rate": 0.004335260115606936,
+        "false_positive_upper95": 0.009426228822419482,
+        "weighted_correct_accept_rate": 0.967797583081571,
+        "weighted_wrong_accept_rate": 0.0009089109201302321,
+        "domains": {
+          "local": {
+            "correct_accept_rate": 0.96875,
+            "wrong_accept_rate": 0.001516990291262136,
+            "rejection_rate": 0.029733009708737865
+          },
+          "mnist": {
+            "correct_accept_rate": 0.9506545820745217,
+            "wrong_accept_rate": 0.0015105740181268882,
+            "rejection_rate": 0.04783484390735146
+          },
+          "printed": {
+            "correct_accept_rate": 1.0,
+            "wrong_accept_rate": 0.0,
+            "rejection_rate": 0.0
+          },
+          "stress": {
+            "correct_accept_rate": 0.9672222222222222,
+            "wrong_accept_rate": 0.0,
+            "rejection_rate": 0.03277777777777778
+          }
+        },
+        "negative_categories": {
+          "rectangle": 0.0,
+          "cross": 0.0,
+          "texture": 0.009950248756218905,
+          "noise": 0.0,
+          "alphabet": 0.0,
+          "triangle": 0.0,
+          "multiple_digits": 0.0,
+          "dots": 0.16
+        },
+        "feasible": true,
+        "shape_weight": 0.0,
+        "shape_max_neural_probability": 1.0,
+        "threshold_policy": "per_class"
+      }
+    },
+    {
+      "mode": "tta3",
+      "shape_weight": 0.15,
+      "shape_max_neural_probability": 1.0,
+      "score": [
+        true,
+        0.967576411177211,
+        -0.001050924432190381,
+        -0.004335260115606936
+      ],
+      "calibration": "models\\v2\\calibration_candidate_tta3_1.json",
+      "validation": {
+        "confidence": 0.0,
+        "per_class_confidence_thresholds": [
+          0.0,
+          0.99,
+          0.9,
+          0.0,
+          0.9,
+          0.0,
+          0.8,
+          0.975,
+          0.7,
+          0.5
+        ],
+        "margin": 0.0,
+        "distance": 16.0,
+        "false_positive_rate": 0.004335260115606936,
+        "false_positive_upper95": 0.009426228822419482,
+        "weighted_correct_accept_rate": 0.9707291844737822,
+        "weighted_wrong_accept_rate": 0.001050924432190381,
+        "domains": {
+          "local": {
+            "correct_accept_rate": 0.9711771844660194,
+            "wrong_accept_rate": 0.00212378640776699,
+            "rejection_rate": 0.02669902912621359
+          },
+          "mnist": {
+            "correct_accept_rate": 0.959214501510574,
+            "wrong_accept_rate": 0.0010070493454179255,
+            "rejection_rate": 0.039778449144008056
+          },
+          "printed": {
+            "correct_accept_rate": 0.9974874371859297,
+            "wrong_accept_rate": 0.0,
+            "rejection_rate": 0.002512562814070352
+          },
+          "stress": {
+            "correct_accept_rate": 0.9688888888888889,
+            "wrong_accept_rate": 0.0,
+            "rejection_rate": 0.03111111111111111
+          }
+        },
+        "negative_categories": {
+          "rectangle": 0.0,
+          "cross": 0.0,
+          "texture": 0.014925373134328358,
+          "noise": 0.0,
+          "alphabet": 0.0044444444444444444,
+          "triangle": 0.0,
+          "multiple_digits": 0.0,
+          "dots": 0.08
+        },
+        "feasible": true,
+        "shape_weight": 0.15,
+        "shape_max_neural_probability": 1.0,
+        "threshold_policy": "per_class"
+      }
+    },
+    {
+      "mode": "tta3",
+      "shape_weight": 0.15,
+      "shape_max_neural_probability": 0.9,
+      "score": [
+        true,
+        0.9673126203815055,
+        -0.0011516293667321736,
+        -0.0036127167630057803
+      ],
+      "calibration": "models\\v2\\calibration_candidate_tta3_2.json",
+      "validation": {
+        "confidence": 0.0,
+        "per_class_confidence_thresholds": [
+          0.0,
+          0.99,
+          0.9,
+          0.0,
+          0.9,
+          0.5,
+          0.7,
+          0.9,
+          0.7,
+          0.5
+        ],
+        "margin": 0.0,
+        "distance": 16.0,
+        "false_positive_rate": 0.0036127167630057803,
+        "false_positive_upper95": 0.00842940142439259,
+        "weighted_correct_accept_rate": 0.970767508481702,
+        "weighted_wrong_accept_rate": 0.0011516293667321736,
+        "domains": {
+          "local": {
+            "correct_accept_rate": 0.972997572815534,
+            "wrong_accept_rate": 0.00212378640776699,
+            "rejection_rate": 0.02487864077669903
+          },
+          "mnist": {
+            "correct_accept_rate": 0.9536757301107754,
+            "wrong_accept_rate": 0.0015105740181268882,
+            "rejection_rate": 0.04481369587109768
+          },
+          "printed": {
+            "correct_accept_rate": 1.0,
+            "wrong_accept_rate": 0.0,
+            "rejection_rate": 0.0
+          },
+          "stress": {
+            "correct_accept_rate": 0.9694444444444444,
+            "wrong_accept_rate": 0.0,
+            "rejection_rate": 0.030555555555555555
+          }
+        },
+        "negative_categories": {
+          "rectangle": 0.0,
+          "cross": 0.0,
+          "texture": 0.014925373134328358,
+          "noise": 0.0,
+          "alphabet": 0.0,
+          "triangle": 0.0,
+          "multiple_digits": 0.0,
+          "dots": 0.08
+        },
+        "feasible": true,
+        "shape_weight": 0.15,
+        "shape_max_neural_probability": 0.9,
+        "threshold_policy": "per_class"
+      }
+    },
+    {
+      "mode": "tta3",
+      "shape_weight": 0.15,
+      "shape_max_neural_probability": 0.95,
+      "score": [
+        true,
+        0.9674339796048066,
+        -0.001030270143431203,
+        -0.0036127167630057803
+      ],
+      "calibration": "models\\v2\\calibration_candidate_tta3_3.json",
+      "validation": {
+        "confidence": 0.0,
+        "per_class_confidence_thresholds": [
+          0.0,
+          0.99,
+          0.9,
+          0.0,
+          0.9,
+          0.5,
+          0.7,
+          0.9,
+          0.7,
+          0.5
+        ],
+        "margin": 0.0,
+        "distance": 16.0,
+        "false_positive_rate": 0.0036127167630057803,
+        "false_positive_upper95": 0.00842940142439259,
+        "weighted_correct_accept_rate": 0.9705247900351002,
+        "weighted_wrong_accept_rate": 0.001030270143431203,
+        "domains": {
+          "local": {
+            "correct_accept_rate": 0.9723907766990292,
+            "wrong_accept_rate": 0.0018203883495145632,
+            "rejection_rate": 0.02578883495145631
+          },
+          "mnist": {
+            "correct_accept_rate": 0.9536757301107754,
+            "wrong_accept_rate": 0.0015105740181268882,
+            "rejection_rate": 0.04481369587109768
+          },
+          "printed": {
+            "correct_accept_rate": 1.0,
+            "wrong_accept_rate": 0.0,
+            "rejection_rate": 0.0
+          },
+          "stress": {
+            "correct_accept_rate": 0.9694444444444444,
+            "wrong_accept_rate": 0.0,
+            "rejection_rate": 0.030555555555555555
+          }
+        },
+        "negative_categories": {
+          "rectangle": 0.0,
+          "cross": 0.0,
+          "texture": 0.014925373134328358,
+          "noise": 0.0,
+          "alphabet": 0.0,
+          "triangle": 0.0,
+          "multiple_digits": 0.0,
+          "dots": 0.08
+        },
+        "feasible": true,
+        "shape_weight": 0.15,
+        "shape_max_neural_probability": 0.95,
+        "threshold_policy": "per_class"
+      }
+    },
+    {
+      "mode": "tta3",
+      "shape_weight": 0.3,
+      "shape_max_neural_probability": 1.0,
+      "score": [
+        true,
+        0.9618250792086539,
+        -0.001419000967940633,
+        -0.004335260115606936
+      ],
+      "calibration": "models\\v2\\calibration_candidate_tta3_4.json",
+      "validation": {
+        "confidence": 0.0,
+        "per_class_confidence_thresholds": [
+          0.7,
+          0.995,
+          0.8,
+          0.0,
+          0.9,
+          0.5,
+          0.8,
+          0.9,
+          0.5,
+          0.0
+        ],
+        "margin": 0.0,
+        "distance": 16.0,
+        "false_positive_rate": 0.004335260115606936,
+        "false_positive_upper95": 0.009426228822419482,
+        "weighted_correct_accept_rate": 0.9660820821124758,
+        "weighted_wrong_accept_rate": 0.001419000967940633,
+        "domains": {
+          "local": {
+            "correct_accept_rate": 0.96875,
+            "wrong_accept_rate": 0.00212378640776699,
+            "rejection_rate": 0.02912621359223301
+          },
+          "mnist": {
+            "correct_accept_rate": 0.9541792547834844,
+            "wrong_accept_rate": 0.002014098690835851,
+            "rejection_rate": 0.04380664652567976
+          },
+          "printed": {
+            "correct_accept_rate": 0.992462311557789,
+            "wrong_accept_rate": 0.0,
+            "rejection_rate": 0.007537688442211055
+          },
+          "stress": {
+            "correct_accept_rate": 0.9616666666666667,
+            "wrong_accept_rate": 0.0005555555555555556,
+            "rejection_rate": 0.03777777777777778
+          }
+        },
+        "negative_categories": {
+          "rectangle": 0.0,
+          "cross": 0.0,
+          "texture": 0.009950248756218905,
+          "noise": 0.0,
+          "alphabet": 0.0044444444444444444,
+          "triangle": 0.0,
+          "multiple_digits": 0.0,
+          "dots": 0.12
+        },
+        "feasible": true,
+        "shape_weight": 0.3,
+        "shape_max_neural_probability": 1.0,
+        "threshold_policy": "per_class"
+      }
+    },
+    {
+      "mode": "tta3",
+      "shape_weight": 0.3,
+      "shape_max_neural_probability": 0.9,
+      "score": [
+        true,
+        0.964733992315138,
+        -0.0013736935245749371,
+        -0.004335260115606936
+      ],
+      "calibration": "models\\v2\\calibration_candidate_tta3_5.json",
+      "validation": {
+        "confidence": 0.0,
+        "per_class_confidence_thresholds": [
+          0.7,
+          0.99,
+          0.8,
+          0.0,
+          0.9,
+          0.5,
+          0.9,
+          0.9,
+          0.5,
+          0.0
+        ],
+        "margin": 0.0,
+        "distance": 16.0,
+        "false_positive_rate": 0.004335260115606936,
+        "false_positive_upper95": 0.009426228822419482,
+        "weighted_correct_accept_rate": 0.9688550728888629,
+        "weighted_wrong_accept_rate": 0.0013736935245749371,
+        "domains": {
+          "local": {
+            "correct_accept_rate": 0.9714805825242718,
+            "wrong_accept_rate": 0.0024271844660194173,
+            "rejection_rate": 0.026092233009708737
+          },
+          "mnist": {
+            "correct_accept_rate": 0.9496475327291037,
+            "wrong_accept_rate": 0.002014098690835851,
+            "rejection_rate": 0.04833836858006042
+          },
+          "printed": {
+            "correct_accept_rate": 1.0,
+            "wrong_accept_rate": 0.0,
+            "rejection_rate": 0.0
+          },
+          "stress": {
+            "correct_accept_rate": 0.9677777777777777,
+            "wrong_accept_rate": 0.0,
+            "rejection_rate": 0.03222222222222222
+          }
+        },
+        "negative_categories": {
+          "rectangle": 0.0,
+          "cross": 0.0,
+          "texture": 0.009950248756218905,
+          "noise": 0.0,
+          "alphabet": 0.0044444444444444444,
+          "triangle": 0.0,
+          "multiple_digits": 0.0,
+          "dots": 0.12
+        },
+        "feasible": true,
+        "shape_weight": 0.3,
+        "shape_max_neural_probability": 0.9,
+        "threshold_policy": "per_class"
+      }
+    },
+    {
+      "mode": "tta3",
+      "shape_weight": 0.3,
+      "shape_max_neural_probability": 0.95,
+      "score": [
+        true,
+        0.9657476070356573,
+        -0.0012523343012739662,
+        -0.004335260115606936
+      ],
+      "calibration": "models\\v2\\calibration_candidate_tta3_6.json",
+      "validation": {
+        "confidence": 0.0,
+        "per_class_confidence_thresholds": [
+          0.7,
+          0.99,
+          0.8,
+          0.0,
+          0.9,
+          0.5,
+          0.9,
+          0.9,
+          0.5,
+          0.0
+        ],
+        "margin": 0.0,
+        "distance": 16.0,
+        "false_positive_rate": 0.004335260115606936,
+        "false_positive_upper95": 0.009426228822419482,
+        "weighted_correct_accept_rate": 0.9695046099394792,
+        "weighted_wrong_accept_rate": 0.0012523343012739662,
+        "domains": {
+          "local": {
+            "correct_accept_rate": 0.9711771844660194,
+            "wrong_accept_rate": 0.00212378640776699,
+            "rejection_rate": 0.02669902912621359
+          },
+          "mnist": {
+            "correct_accept_rate": 0.9526686807653575,
+            "wrong_accept_rate": 0.002014098690835851,
+            "rejection_rate": 0.045317220543806644
+          },
+          "printed": {
+            "correct_accept_rate": 1.0,
+            "wrong_accept_rate": 0.0,
+            "rejection_rate": 0.0
+          },
+          "stress": {
+            "correct_accept_rate": 0.9683333333333334,
+            "wrong_accept_rate": 0.0,
+            "rejection_rate": 0.03166666666666667
+          }
+        },
+        "negative_categories": {
+          "rectangle": 0.0,
+          "cross": 0.0,
+          "texture": 0.009950248756218905,
+          "noise": 0.0,
+          "alphabet": 0.0044444444444444444,
+          "triangle": 0.0,
+          "multiple_digits": 0.0,
+          "dots": 0.12
+        },
+        "feasible": true,
+        "shape_weight": 0.3,
+        "shape_max_neural_probability": 0.95,
+        "threshold_policy": "per_class"
+      }
+    },
+    {
+      "mode": "tta3",
+      "shape_weight": 0.45,
+      "shape_max_neural_probability": 1.0,
+      "score": [
+        true,
+        0.9585131627839724,
+        -0.0013389503221580188,
+        -0.004335260115606936
+      ],
+      "calibration": "models\\v2\\calibration_candidate_tta3_7.json",
+      "validation": {
+        "confidence": 0.0,
+        "per_class_confidence_thresholds": [
+          0.8,
+          0.995,
+          0.9,
+          0.0,
+          0.95,
+          0.8,
+          0.7,
+          0.9,
+          0.0,
+          0.0
+        ],
+        "margin": 0.3,
+        "distance": 16.0,
+        "false_positive_rate": 0.004335260115606936,
+        "false_positive_upper95": 0.009426228822419482,
+        "weighted_correct_accept_rate": 0.9625300137504464,
+        "weighted_wrong_accept_rate": 0.0013389503221580188,
+        "domains": {
+          "local": {
+            "correct_accept_rate": 0.962378640776699,
+            "wrong_accept_rate": 0.0024271844660194173,
+            "rejection_rate": 0.03519417475728155
+          },
+          "mnist": {
+            "correct_accept_rate": 0.9516616314199395,
+            "wrong_accept_rate": 0.0010070493454179255,
+            "rejection_rate": 0.0473313192346425
+          },
+          "printed": {
+            "correct_accept_rate": 0.992462311557789,
+            "wrong_accept_rate": 0.0,
+            "rejection_rate": 0.007537688442211055
+          },
+          "stress": {
+            "correct_accept_rate": 0.96,
+            "wrong_accept_rate": 0.0005555555555555556,
+            "rejection_rate": 0.03944444444444444
+          }
+        },
+        "negative_categories": {
+          "rectangle": 0.0,
+          "cross": 0.0,
+          "texture": 0.014925373134328358,
+          "noise": 0.0,
+          "alphabet": 0.0044444444444444444,
+          "triangle": 0.0,
+          "multiple_digits": 0.0,
+          "dots": 0.08
+        },
+        "feasible": true,
+        "shape_weight": 0.45,
+        "shape_max_neural_probability": 1.0,
+        "threshold_policy": "per_class"
+      }
+    },
+    {
+      "mode": "tta3",
+      "shape_weight": 0.45,
+      "shape_max_neural_probability": 0.9,
+      "score": [
+        true,
+        0.9619020815612198,
+        -0.0013182960333988404,
+        -0.004335260115606936
+      ],
+      "calibration": "models\\v2\\calibration_candidate_tta3_8.json",
+      "validation": {
+        "confidence": 0.0,
+        "per_class_confidence_thresholds": [
+          0.0,
+          0.99,
+          0.8,
+          0.0,
+          0.9,
+          0.8,
+          0.9,
+          0.9,
+          0.0,
+          0.0
+        ],
+        "margin": 0.3,
+        "distance": 16.0,
+        "false_positive_rate": 0.004335260115606936,
+        "false_positive_upper95": 0.009426228822419482,
+        "weighted_correct_accept_rate": 0.9658569696614163,
+        "weighted_wrong_accept_rate": 0.0013182960333988404,
+        "domains": {
+          "local": {
+            "correct_accept_rate": 0.9678398058252428,
+            "wrong_accept_rate": 0.00212378640776699,
+            "rejection_rate": 0.030036407766990292
+          },
+          "mnist": {
+            "correct_accept_rate": 0.9436052366565961,
+            "wrong_accept_rate": 0.0015105740181268882,
+            "rejection_rate": 0.05488418932527694
+          },
+          "printed": {
+            "correct_accept_rate": 1.0,
+            "wrong_accept_rate": 0.0,
+            "rejection_rate": 0.0
+          },
+          "stress": {
+            "correct_accept_rate": 0.9666666666666667,
+            "wrong_accept_rate": 0.0005555555555555556,
+            "rejection_rate": 0.03277777777777778
+          }
+        },
+        "negative_categories": {
+          "rectangle": 0.0,
+          "cross": 0.0,
+          "texture": 0.009950248756218905,
+          "noise": 0.0,
+          "alphabet": 0.008888888888888889,
+          "triangle": 0.0,
+          "multiple_digits": 0.0,
+          "dots": 0.08
+        },
+        "feasible": true,
+        "shape_weight": 0.45,
+        "shape_max_neural_probability": 0.9,
+        "threshold_policy": "per_class"
+      }
+    },
+    {
+      "mode": "tta3",
+      "shape_weight": 0.45,
+      "shape_max_neural_probability": 0.95,
+      "score": [
+        true,
+        0.962478133341155,
+        -0.0011969368100978697,
+        -0.004335260115606936
+      ],
+      "calibration": "models\\v2\\calibration_candidate_tta3_9.json",
+      "validation": {
+        "confidence": 0.0,
+        "per_class_confidence_thresholds": [
+          0.0,
+          0.99,
+          0.8,
+          0.0,
+          0.9,
+          0.8,
+          0.9,
+          0.9,
+          0.0,
+          0.0
+        ],
+        "margin": 0.3,
+        "distance": 16.0,
+        "false_positive_rate": 0.004335260115606936,
+        "false_positive_upper95": 0.009426228822419482,
+        "weighted_correct_accept_rate": 0.9660689437714486,
+        "weighted_wrong_accept_rate": 0.0011969368100978697,
+        "domains": {
+          "local": {
+            "correct_accept_rate": 0.9675364077669902,
+            "wrong_accept_rate": 0.0018203883495145632,
+            "rejection_rate": 0.030643203883495146
+          },
+          "mnist": {
+            "correct_accept_rate": 0.9436052366565961,
+            "wrong_accept_rate": 0.0015105740181268882,
+            "rejection_rate": 0.05488418932527694
+          },
+          "printed": {
+            "correct_accept_rate": 1.0,
+            "wrong_accept_rate": 0.0,
+            "rejection_rate": 0.0
+          },
+          "stress": {
+            "correct_accept_rate": 0.9677777777777777,
+            "wrong_accept_rate": 0.0005555555555555556,
+            "rejection_rate": 0.03166666666666667
+          }
+        },
+        "negative_categories": {
+          "rectangle": 0.0,
+          "cross": 0.0,
+          "texture": 0.009950248756218905,
+          "noise": 0.0,
+          "alphabet": 0.008888888888888889,
+          "triangle": 0.0,
+          "multiple_digits": 0.0,
+          "dots": 0.08
+        },
+        "feasible": true,
+        "shape_weight": 0.45,
+        "shape_max_neural_probability": 0.95,
+        "threshold_policy": "per_class"
+      }
+    },
+    {
+      "mode": "tta3",
+      "shape_weight": 0.6,
+      "shape_max_neural_probability": 1.0,
+      "score": [
+        true,
+        0.9295755022435677,
+        -0.001231680012514788,
+        -0.004335260115606936
+      ],
+      "calibration": "models\\v2\\calibration_candidate_tta3_10.json",
+      "validation": {
+        "confidence": 0.0,
+        "per_class_confidence_thresholds": [
+          0.7,
+          0.999,
+          0.9,
+          0.0,
+          0.95,
+          0.0,
+          0.0,
+          0.8,
+          0.0,
+          0.0
+        ],
+        "margin": 0.0,
+        "distance": 4.0,
+        "false_positive_rate": 0.004335260115606936,
+        "false_positive_upper95": 0.009426228822419482,
+        "weighted_correct_accept_rate": 0.9332705422811121,
+        "weighted_wrong_accept_rate": 0.001231680012514788,
+        "domains": {
+          "local": {
+            "correct_accept_rate": 0.941747572815534,
+            "wrong_accept_rate": 0.0018203883495145632,
+            "rejection_rate": 0.05643203883495146
+          },
+          "mnist": {
+            "correct_accept_rate": 0.9008056394763343,
+            "wrong_accept_rate": 0.0025176233635448137,
+            "rejection_rate": 0.09667673716012085
+          },
+          "printed": {
+            "correct_accept_rate": 0.9874371859296482,
+            "wrong_accept_rate": 0.0,
+            "rejection_rate": 0.01256281407035176
+          },
+          "stress": {
+            "correct_accept_rate": 0.9255555555555556,
+            "wrong_accept_rate": 0.0,
+            "rejection_rate": 0.07444444444444444
+          }
+        },
+        "negative_categories": {
+          "rectangle": 0.0,
+          "cross": 0.0,
+          "texture": 0.0,
+          "noise": 0.0,
+          "alphabet": 0.017777777777777778,
+          "triangle": 0.0,
+          "multiple_digits": 0.0,
+          "dots": 0.08
+        },
+        "feasible": true,
+        "shape_weight": 0.6,
+        "shape_max_neural_probability": 1.0,
+        "threshold_policy": "per_class"
+      }
+    },
+    {
+      "mode": "tta3",
+      "shape_weight": 0.6,
+      "shape_max_neural_probability": 0.9,
+      "score": [
+        true,
+        0.9631941160942129,
+        -0.0008535134289541352,
+        -0.004335260115606936
+      ],
+      "calibration": "models\\v2\\calibration_candidate_tta3_11.json",
+      "validation": {
+        "confidence": 0.0,
+        "per_class_confidence_thresholds": [
+          0.9,
+          0.975,
+          0.9,
+          0.0,
+          0.95,
+          0.9,
+          0.9,
+          0.975,
+          0.0,
+          0.9
+        ],
+        "margin": 0.3,
+        "distance": 16.0,
+        "false_positive_rate": 0.004335260115606936,
+        "false_positive_upper95": 0.009426228822419482,
+        "weighted_correct_accept_rate": 0.9657546563810753,
+        "weighted_wrong_accept_rate": 0.0008535134289541352,
+        "domains": {
+          "local": {
+            "correct_accept_rate": 0.9648058252427184,
+            "wrong_accept_rate": 0.0012135922330097086,
+            "rejection_rate": 0.03398058252427184
+          },
+          "mnist": {
+            "correct_accept_rate": 0.9516616314199395,
+            "wrong_accept_rate": 0.0010070493454179255,
+            "rejection_rate": 0.0473313192346425
+          },
+          "printed": {
+            "correct_accept_rate": 1.0,
+            "wrong_accept_rate": 0.0,
+            "rejection_rate": 0.0
+          },
+          "stress": {
+            "correct_accept_rate": 0.965,
+            "wrong_accept_rate": 0.0005555555555555556,
+            "rejection_rate": 0.034444444444444444
+          }
+        },
+        "negative_categories": {
+          "rectangle": 0.0,
+          "cross": 0.0,
+          "texture": 0.014925373134328358,
+          "noise": 0.0,
+          "alphabet": 0.008888888888888889,
+          "triangle": 0.0,
+          "multiple_digits": 0.0,
+          "dots": 0.04
+        },
+        "feasible": true,
+        "shape_weight": 0.6,
+        "shape_max_neural_probability": 0.9,
+        "threshold_policy": "per_class"
+      }
+    },
+    {
+      "mode": "tta3",
+      "shape_weight": 0.6,
+      "shape_max_neural_probability": 0.95,
+      "score": [
+        true,
+        0.9556138503505117,
+        -0.0016410651257833964,
+        -0.004335260115606936
+      ],
+      "calibration": "models\\v2\\calibration_candidate_tta3_12.json",
+      "validation": {
+        "confidence": 0.0,
+        "per_class_confidence_thresholds": [
+          0.9,
+          0.99,
+          0.9,
+          0.0,
+          0.95,
+          0.8,
+          0.9,
+          0.9,
+          0.8,
+          0.5
+        ],
+        "margin": 0.0,
+        "distance": 16.0,
+        "false_positive_rate": 0.004335260115606936,
+        "false_positive_upper95": 0.009426228822419482,
+        "weighted_correct_accept_rate": 0.9605370457278619,
+        "weighted_wrong_accept_rate": 0.0016410651257833964,
+        "domains": {
+          "local": {
+            "correct_accept_rate": 0.9620752427184466,
+            "wrong_accept_rate": 0.0024271844660194173,
+            "rejection_rate": 0.03549757281553398
+          },
+          "mnist": {
+            "correct_accept_rate": 0.9335347432024169,
+            "wrong_accept_rate": 0.0025176233635448137,
+            "rejection_rate": 0.06394763343403827
+          },
+          "printed": {
+            "correct_accept_rate": 1.0,
+            "wrong_accept_rate": 0.0,
+            "rejection_rate": 0.0
+          },
+          "stress": {
+            "correct_accept_rate": 0.9633333333333334,
+            "wrong_accept_rate": 0.0005555555555555556,
+            "rejection_rate": 0.03611111111111111
+          }
+        },
+        "negative_categories": {
+          "rectangle": 0.0,
+          "cross": 0.0,
+          "texture": 0.009950248756218905,
+          "noise": 0.0,
+          "alphabet": 0.008888888888888889,
+          "triangle": 0.0,
+          "multiple_digits": 0.0,
+          "dots": 0.08
+        },
+        "feasible": true,
+        "shape_weight": 0.6,
+        "shape_max_neural_probability": 0.95,
+        "threshold_policy": "per_class"
+      }
+    },
+    {
+      "mode": "tta3",
+      "shape_weight": 1.0,
+      "shape_max_neural_probability": 1.0,
+      "score": [
+        true,
+        0.8631791659782109,
+        -0.0013530392358157587,
+        -0.004335260115606936
+      ],
+      "calibration": "models\\v2\\calibration_candidate_tta3_13.json",
+      "validation": {
+        "confidence": 0.0,
+        "per_class_confidence_thresholds": [
+          0.9,
+          0.999,
+          0.975,
+          0.0,
+          0.99,
+          0.7,
+          0.0,
+          0.0,
+          0.0,
+          0.5
+        ],
+        "margin": 0.0,
+        "distance": 4.0,
+        "false_positive_rate": 0.004335260115606936,
+        "false_positive_upper95": 0.009426228822419482,
+        "weighted_correct_accept_rate": 0.8672382836856581,
+        "weighted_wrong_accept_rate": 0.0013530392358157587,
+        "domains": {
+          "local": {
+            "correct_accept_rate": 0.877123786407767,
+            "wrong_accept_rate": 0.00212378640776699,
+            "rejection_rate": 0.12075242718446602
+          },
+          "mnist": {
+            "correct_accept_rate": 0.8066465256797583,
+            "wrong_accept_rate": 0.0025176233635448137,
+            "rejection_rate": 0.1908358509566969
+          },
+          "printed": {
+            "correct_accept_rate": 0.9522613065326633,
+            "wrong_accept_rate": 0.0,
+            "rejection_rate": 0.04773869346733668
+          },
+          "stress": {
+            "correct_accept_rate": 0.8661111111111112,
+            "wrong_accept_rate": 0.0,
+            "rejection_rate": 0.1338888888888889
+          }
+        },
+        "negative_categories": {
+          "rectangle": 0.0,
+          "cross": 0.0,
+          "texture": 0.0,
+          "noise": 0.0,
+          "alphabet": 0.022222222222222223,
+          "triangle": 0.0,
+          "multiple_digits": 0.0,
+          "dots": 0.04
+        },
+        "feasible": true,
+        "shape_weight": 1.0,
+        "shape_max_neural_probability": 1.0,
+        "threshold_policy": "per_class"
+      }
+    },
+    {
+      "mode": "tta3",
+      "shape_weight": 1.0,
+      "shape_max_neural_probability": 0.9,
+      "score": [
+        true,
+        0.9493779759285874,
+        -0.0005654875389864977,
+        -0.004335260115606936
+      ],
+      "calibration": "models\\v2\\calibration_candidate_tta3_14.json",
+      "validation": {
+        "confidence": 0.0,
+        "per_class_confidence_thresholds": [
+          0.9,
+          0.975,
+          0.975,
+          0.0,
+          0.975,
+          0.95,
+          0.0,
+          0.95,
+          0.8,
+          0.7
+        ],
+        "margin": 0.0,
+        "distance": 4.0,
+        "false_positive_rate": 0.004335260115606936,
+        "false_positive_upper95": 0.009426228822419482,
+        "weighted_correct_accept_rate": 0.951074438545547,
+        "weighted_wrong_accept_rate": 0.0005654875389864977,
+        "domains": {
+          "local": {
+            "correct_accept_rate": 0.9505461165048543,
+            "wrong_accept_rate": 0.0009101941747572816,
+            "rejection_rate": 0.04854368932038835
+          },
+          "mnist": {
+            "correct_accept_rate": 0.9209466263846928,
+            "wrong_accept_rate": 0.0010070493454179255,
+            "rejection_rate": 0.07804632426988922
+          },
+          "printed": {
+            "correct_accept_rate": 1.0,
+            "wrong_accept_rate": 0.0,
+            "rejection_rate": 0.0
+          },
+          "stress": {
+            "correct_accept_rate": 0.9555555555555556,
+            "wrong_accept_rate": 0.0,
+            "rejection_rate": 0.044444444444444446
+          }
+        },
+        "negative_categories": {
+          "rectangle": 0.0,
+          "cross": 0.0,
+          "texture": 0.009950248756218905,
+          "noise": 0.0,
+          "alphabet": 0.013333333333333334,
+          "triangle": 0.0,
+          "multiple_digits": 0.0,
+          "dots": 0.04
+        },
+        "feasible": true,
+        "shape_weight": 1.0,
+        "shape_max_neural_probability": 0.9,
+        "threshold_policy": "per_class"
+      }
+    },
+    {
+      "mode": "tta3",
+      "shape_weight": 1.0,
+      "shape_max_neural_probability": 0.95,
+      "score": [
+        true,
+        0.9506957977688479,
+        -0.0005654875389864977,
+        -0.004335260115606936
+      ],
+      "calibration": "models\\v2\\calibration_candidate_tta3_15.json",
+      "validation": {
+        "confidence": 0.0,
+        "per_class_confidence_thresholds": [
+          0.9,
+          0.975,
+          0.95,
+          0.0,
+          0.975,
+          0.95,
+          0.0,
+          0.95,
+          0.8,
+          0.7
+        ],
+        "margin": 0.0,
+        "distance": 4.0,
+        "false_positive_rate": 0.004335260115606936,
+        "false_positive_upper95": 0.009426228822419482,
+        "weighted_correct_accept_rate": 0.9523922603858075,
+        "weighted_wrong_accept_rate": 0.0005654875389864977,
+        "domains": {
+          "local": {
+            "correct_accept_rate": 0.9535800970873787,
+            "wrong_accept_rate": 0.0009101941747572816,
+            "rejection_rate": 0.04550970873786408
+          },
+          "mnist": {
+            "correct_accept_rate": 0.9239677744209466,
+            "wrong_accept_rate": 0.0010070493454179255,
+            "rejection_rate": 0.07502517623363544
+          },
+          "printed": {
+            "correct_accept_rate": 1.0,
+            "wrong_accept_rate": 0.0,
+            "rejection_rate": 0.0
+          },
+          "stress": {
+            "correct_accept_rate": 0.9538888888888889,
+            "wrong_accept_rate": 0.0,
+            "rejection_rate": 0.04611111111111111
+          }
+        },
+        "negative_categories": {
+          "rectangle": 0.0,
+          "cross": 0.0,
+          "texture": 0.009950248756218905,
+          "noise": 0.0,
+          "alphabet": 0.013333333333333334,
+          "triangle": 0.0,
+          "multiple_digits": 0.0,
+          "dots": 0.04
+        },
+        "feasible": true,
+        "shape_weight": 1.0,
+        "shape_max_neural_probability": 0.95,
+        "threshold_policy": "per_class"
+      }
+    }
+  ],
+  "known_cases": [
+    {
+      "image": "dataset0to9/0/Zero_full (1507).jpg",
+      "expected": 0,
+      "prediction": {
+        "digit": 0,
+        "confidence": 0.9994357228279114,
+        "status": "0",
+        "reason": "accepted",
+        "bbox": [
+          19,
+          53,
+          36,
+          46
+        ]
+      }
+    },
+    {
+      "image": "dataset0to9/0/Zero_full (1998).jpg",
+      "expected": 0,
+      "prediction": {
+        "digit": 0,
+        "confidence": 0.989944577217102,
+        "status": "0",
+        "reason": "accepted",
+        "bbox": [
+          10,
+          36,
+          46,
+          75
+        ]
+      }
+    },
+    {
+      "image": "dataset0to9/1/One_full (830).jpg",
+      "expected": 1,
+      "prediction": {
+        "digit": 1,
+        "confidence": 0.9996194839477539,
+        "status": "1",
+        "reason": "accepted",
+        "bbox": [
+          19,
+          29,
+          45,
+          68
+        ]
+      }
+    },
+    {
+      "image": "dataset0to9/2/Two_full (470).jpg",
+      "expected": 2,
+      "prediction": {
+        "digit": 2,
+        "confidence": 0.9997244477272034,
+        "status": "2",
+        "reason": "accepted",
+        "bbox": [
+          9,
+          8,
+          66,
+          124
+        ]
+      }
+    },
+    {
+      "image": "dataset0to9/3/Three_full (1775).jpg",
+      "expected": 3,
+      "prediction": {
+        "digit": 3,
+        "confidence": 0.9997727274894714,
+        "status": "3",
+        "reason": "accepted",
+        "bbox": [
+          21,
+          34,
+          42,
+          73
+        ]
+      }
+    },
+    {
+      "image": "dataset0to9/4/Four_full (1090).jpg",
+      "expected": 4,
+      "prediction": {
+        "digit": 4,
+        "confidence": 0.9991878867149353,
+        "status": "4",
+        "reason": "accepted",
+        "bbox": [
+          16,
+          50,
+          48,
+          59
+        ]
+      }
+    },
+    {
+      "image": "dataset0to9/4/Four_full (1437).jpg",
+      "expected": 4,
+      "prediction": {
+        "digit": 4,
+        "confidence": 0.917603075504303,
+        "status": "4",
+        "reason": "accepted",
+        "bbox": [
+          25,
+          32,
+          51,
+          86
+        ]
+      }
+    },
+    {
+      "image": "dataset0to9/5/Five_full (1751).jpg",
+      "expected": 5,
+      "prediction": {
+        "digit": 5,
+        "confidence": 0.9999806880950928,
+        "status": "5",
+        "reason": "accepted",
+        "bbox": [
+          17,
+          29,
+          73,
+          56
+        ]
+      }
+    },
+    {
+      "image": "dataset0to9/6/Six_full (102).jpg",
+      "expected": 6,
+      "prediction": {
+        "digit": 6,
+        "confidence": 0.9997001886367798,
+        "status": "6",
+        "reason": "accepted",
+        "bbox": [
+          17,
+          41,
+          48,
+          50
+        ]
+      }
+    },
+    {
+      "image": "dataset0to9/7/Seven_full (725).jpg",
+      "expected": 7,
+      "prediction": {
+        "digit": 7,
+        "confidence": 0.9999688863754272,
+        "status": "7",
+        "reason": "accepted",
+        "bbox": [
+          23,
+          28,
+          51,
+          73
+        ]
+      }
+    },
+    {
+      "image": "dataset0to9/8/Eight_full (1229).jpg",
+      "expected": 8,
+      "prediction": {
+        "digit": 8,
+        "confidence": 0.9998934268951416,
+        "status": "8",
+        "reason": "accepted",
+        "bbox": [
+          9,
+          20,
+          54,
+          105
+        ]
+      }
+    },
+    {
+      "image": "dataset0to9/9/Nine_full (1195).jpg",
+      "expected": 9,
+      "prediction": {
+        "digit": null,
+        "confidence": 0.6999504566192627,
+        "status": "Unknown",
+        "reason": "rejection_gate",
+        "bbox": [
+          0,
+          36,
+          67,
+          99
+        ]
+      }
+    },
+    {
+      "image": "dataset0to9/9/Nine_full (587).jpg",
+      "expected": 9,
+      "prediction": {
+        "digit": 9,
+        "confidence": 0.9999661445617676,
+        "status": "9",
+        "reason": "accepted",
+        "bbox": [
+          9,
+          29,
+          57,
+          84
+        ]
+      }
+    },
+    {
+      "image": "nine-706889_1280.jpg",
+      "expected": 9,
+      "prediction": {
+        "digit": 9,
+        "confidence": 0.9858602285385132,
+        "status": "9",
+        "reason": "accepted",
+        "bbox": [
+          255,
+          142,
+          775,
+          992
+        ]
+      }
+    }
+  ],
+  "test_model_inference_executed": false
+}

@@ -1,0 +1,84 @@
+{
+  "counts": {
+    "train": {
+      "local": 15057,
+      "mnist": 14809,
+      "printed": 1941,
+      "negative": 9276
+    },
+    "validation": {
+      "local": 3296,
+      "mnist": 1986,
+      "printed": 398,
+      "reference": 1,
+      "negative": 1384
+    },
+    "test": {
+      "local": 3202,
+      "mnist": 10205,
+      "negative": 1340,
+      "printed": 661
+    }
+  },
+  "positive_preprocessing_rejections": {
+    "local": 134,
+    "mnist": 1
+  },
+  "ambiguous_content_groups": 1,
+  "group_count": 56278,
+  "mnist_archive_sha256": "731c5ac602752760c8e48fbffcf8c3b850d9dc2a2aedcf2cc48468fc17b673d1",
+  "mnist_source": "https://keras.io/api/datasets/mnist/",
+  "mnist_license": "CC BY-SA 3.0; Yann LeCun and Corinna Cortes",
+  "font_paths": [
+    "C:\\Windows\\Fonts\\arial.ttf",
+    "C:\\Windows\\Fonts\\times.ttf",
+    "C:\\Windows\\Fonts\\cour.ttf",
+    "C:\\Windows\\Fonts\\calibri.ttf",
+    "C:\\Windows\\Fonts\\verdana.ttf",
+    "C:\\Windows\\Fonts\\tahoma.ttf"
+  ],
+  "manifest_sha256": "4bc93bff1776ff820323efaeef16e59fee495bfd4bb858deb8350aec7cca968f",
+  "known_cases_all_excluded_from_training": true,
+  "training_conflict_rows_moved_to_validation": 0,
+  "class_counts": {
+    "train": {
+      "0": 3230,
+      "1": 3064,
+      "2": 3248,
+      "3": 3199,
+      "4": 3264,
+      "5": 3175,
+      "6": 3180,
+      "7": 3148,
+      "8": 3170,
+      "9": 3129,
+      "10": 9276
+    },
+    "validation": {
+      "0": 581,
+      "1": 547,
+      "2": 579,
+      "3": 617,
+      "4": 563,
+      "5": 541,
+      "6": 576,
+      "7": 560,
+      "8": 568,
+      "9": 549,
+      "10": 1384
+    },
+    "test": {
+      "0": 1405,
+      "1": 1765,
+      "2": 1438,
+      "3": 1396,
+      "4": 1334,
+      "5": 1302,
+      "6": 1323,
+      "7": 1436,
+      "8": 1321,
+      "9": 1348,
+      "10": 1340
+    }
+  }
+}

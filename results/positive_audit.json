@@ -1,0 +1,73 @@
+{
+  "total_files": 21555,
+  "readable": 21555,
+  "class_counts": {
+    "0": 2236,
+    "1": 2241,
+    "2": 2233,
+    "3": 2202,
+    "4": 2179,
+    "5": 2126,
+    "6": 2121,
+    "7": 2116,
+    "8": 2085,
+    "9": 2016
+  },
+  "image_sizes": {
+    "(90, 140)": 21555
+  },
+  "modes": {
+    "RGB": 21555
+  },
+  "corrupt": [],
+  "invalid_preprocessing": 812,
+  "exact_canonical_duplicate_count": 55,
+  "perceptual_groups": 20643,
+  "cross_label_conflicting_groups": [],
+  "conflict_images": 0,
+  "split_counts": {
+    "train": {
+      "0": 1509,
+      "1": 1552,
+      "2": 1516,
+      "3": 1478,
+      "4": 1430,
+      "5": 1261,
+      "6": 1456,
+      "7": 1472,
+      "8": 1445,
+      "9": 1353
+    },
+    "validation": {
+      "0": 324,
+      "1": 333,
+      "2": 326,
+      "3": 316,
+      "4": 306,
+      "5": 270,
+      "6": 314,
+      "7": 315,
+      "8": 309,
+      "9": 290
+    },
+    "test": {
+      "0": 324,
+      "1": 332,
+      "2": 327,
+      "3": 318,
+      "4": 308,
+      "5": 271,
+      "6": 313,
+      "7": 315,
+      "8": 312,
+      "9": 293
+    }
+  },
+  "split_groups": {
+    "train": 14445,
+    "validation": 3097,
+    "test": 3101
+  },
+  "label_audit": "Cross-label duplicate conflicts quarantined; remaining labels not exhaustively human verified.",
+  "provenance": "No author/writer IDs, source or license supplied; writer independence cannot be certified."
+}

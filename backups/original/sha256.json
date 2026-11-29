@@ -1,0 +1,22 @@
+[
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "2B86FEEF61EAC54CBC406FB57AA783A9C1EDC387774029F8FAAF5DCE642EB590",
+        "Path":  "E:\\0to9\\backups\\original\\app.py"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "1D99046589E302FFFD64EB050FF9AA66571305306948F90F51608AD7FAA3FBBD",
+        "Path":  "E:\\0to9\\backups\\original\\digit_cnn.pth"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "EED21B19FABA443F0024BF730DB6E16B5DFDAF2A23CEDE0B136342672D1D89D7",
+        "Path":  "E:\\0to9\\backups\\original\\model.ipynb"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "1E0189774825AA6EE662C641EA94A05AC01A41CB17503C6FECE9702E4FA365FB",
+        "Path":  "E:\\0to9\\backups\\original\\nine-706889_1280.jpg"
+    }
+]

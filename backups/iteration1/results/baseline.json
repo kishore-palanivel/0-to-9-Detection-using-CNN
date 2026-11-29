@@ -1,0 +1,45 @@
+{
+  "caveat": "Original checkpoint trained on an unsaved random 80% of this corpus. These are retrospective familiar-corpus comparisons, NOT independent original-model test estimates.",
+  "notebook_recorded_validation_accuracy": 0.9817,
+  "notebook_split_reproducible": false,
+  "model_bytes": 8775141,
+  "notebook_grayscale": {
+    "samples": 3113,
+    "batch_amortized_ms": 3.266595020876343,
+    "accuracy": 0.9926116286540315,
+    "per_class_accuracy": {
+      "0": 0.9938271604938271,
+      "1": 1.0,
+      "2": 0.9755351681957186,
+      "3": 0.9811320754716981,
+      "4": 1.0,
+      "5": 1.0,
+      "6": 1.0,
+      "7": 0.9968253968253968,
+      "8": 0.9871794871794872,
+      "9": 0.9931740614334471
+    }
+  },
+  "original_app_threshold_inverted": {
+    "samples": 3113,
+    "batch_amortized_ms": 2.4743271121080648,
+    "accuracy": 0.14102152264696435,
+    "per_class_accuracy": {
+      "0": 0.0,
+      "1": 0.0,
+      "2": 0.0,
+      "3": 0.0,
+      "4": 0.022727272727272728,
+      "5": 0.0,
+      "6": 0.0,
+      "7": 0.5365079365079365,
+      "8": 0.0,
+      "9": 0.8976109215017065
+    }
+  },
+  "original_app_negatives": {
+    "samples": 1510,
+    "batch_amortized_ms": 2.8715169536354965,
+    "false_positive_rate": 1.0
+  }
+}
